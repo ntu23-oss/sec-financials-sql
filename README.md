@@ -20,8 +20,19 @@ Full specs in [PROBLEMS.md](PROBLEMS.md), queries in [solutions/](solutions/), o
 ## Findings
 Across 2,023 U.S. filers with at least $500M in revenue, the tie-out check proved to be most useful. Reported gross profit failed to reconcile with revenue minus cost of revenue for a few dozen company-years, Autohome was off by more than 5,000%, consistent with mixed RMB and USD tags, and eHealth was off about 60%, from a nonstandard cost tag. Tag inconsistency also drives false signals elsewhere: BlackRock's apparent 89% revenue growth in 2025 comes from a change in which revenue tag it reported, not from the business. Return on equity above 1,000% at Colgate-Palmolive and Boeing is real arithmetic on equity shrunk by years of buybacks and losses, a reminder that ROE needs a balance-sheet check. Among companies sharing its SIC code, namely Qualcomm, Ubiquiti, and Vislink, Motorola Solutions sits in the middle on operating margin at 25.6%, with 8% revenue growth.
 
+## MSI Analysis
 
-## How it works
+In summer 2025 I interned in inside territory sales at Motorola Solutions. Alongside
+my sales work, I ran a project with the Analytics and Business Intelligence team by
+querying the Salesforce CRM for accounts that had bought drones or related BRINC
+products, used them to seed a target pipeline for newly acquired product lines, and
+built Tableau views of it for an investor relations presentation.
+
+That project showed me strategy from the inside: grow by acquiring products and selling them into an installed base of public safety customers. Problem 11 looks at the same company from the outside. In its SEC industry code, Motorola posts a 25.6% operating margin on $11.7B of 2025 revenue, with 8% growth. That is a strong margin for a hardware company, and it matches what the suggestion they taught in sales that much of the value sits in software, services and recurring contracts layered on top of the radios.
+
+The comparison also shows where public data falls short. SIC codes are coarse, so Motorola's closest competitors in public safety technology file under other codes and don't appear in its peer group. A better benchmark would use a hand-picked peer set, which is the next thing I'd add.
+
+## Procedure Notes
 
 ```
 fetch.py     download SEC frames, tickers and SIC codes into raw/   (needs SEC_USER_AGENT)
