@@ -19,8 +19,16 @@ FIXTURE_DB = HERE / "fixture" / "fixture.duckdb"
 N_PROBLEMS = 13
 
 
+def _complete(db):
+    try:
+        with duckdb.connect(str(db), read_only=True) as con:
+            return con.execute("SELECT COUNT(*) FROM revenue_clean").fetchone()[0] > 0
+    except Exception:
+        return False
+
+
 def connect():
-    if not FIXTURE_DB.exists():
+    if not (FIXTURE_DB.exists() and _complete(FIXTURE_DB)):  # missing, or left half-built by a crash
         sys.path.insert(0, str(HERE))
         from build import build
         build(HERE / "fixture" / "raw", FIXTURE_DB)
