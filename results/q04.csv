@@ -1,4 +1,4 @@
-ticker,"round((r24 / 1e6), 1)","round((r25 / 1e6), 1)",growth_pct
+ticker,rev_2024_musd,rev_2025_musd,growth_pct
 EXE,4235.0,12124.0,186.3
 VG,4972.0,13769.0,176.9
 CRWV,1915.0,5131.0,167.9

@@ -24,7 +24,7 @@ AEIS,Electronics and Communications Equipment
 HLIO,Manufacturing
 ALV,Manufacturing
 DCH,Manufacturing
-,Manufacturing
+PARK OHIO INDUSTRIES INC/OH,Manufacturing
 PTCT,Manufacturing
 NOVT,Electronics and Communications Equipment
 DXCM,Instruments and Medical Devices
@@ -66,7 +66,7 @@ NI,Utilities
 KMI,Utilities
 TLN,Utilities
 EVRG,Utilities
-,Utilities
+"FirstEnergy Transmission, LLC",Utilities
 ROST,Retail
 LE,Retail
 FCFS,Retail
@@ -84,10 +84,10 @@ FHB,Finance and Real Estate
 RLI,Finance and Real Estate
 RGLD,Finance and Real Estate
 SEIC,Finance and Real Estate
-,Finance and Real Estate
+CATERPILLAR FINANCIAL SERVICES CORP,Finance and Real Estate
 RDN,Finance and Real Estate
 IVZ,Finance and Real Estate
-,Finance and Real Estate
+AVALONBAY COMMUNITIES INC,Finance and Real Estate
 COF,Finance and Real Estate
 ECPG,Finance and Real Estate
 GNW,Finance and Real Estate
@@ -95,7 +95,7 @@ FNF,Finance and Real Estate
 TREE,Finance and Real Estate
 ENVA,Finance and Real Estate
 VOYA,Finance and Real Estate
-,Finance and Real Estate
+STORE CAPITAL LLC,Finance and Real Estate
 GLPI,Finance and Real Estate
 VIRT,Finance and Real Estate
 PJT,Finance and Real Estate
@@ -103,11 +103,11 @@ TW,Finance and Real Estate
 UWMC,Finance and Real Estate
 RYAN,Finance and Real Estate
 META,Software and IT Services
-,Software and IT Services
+"Confluent, Inc.",Software and IT Services
 ESTC,Software and IT Services
 RBBN,Software and IT Services
 CRWV,Software and IT Services
-,Software and IT Services
+"OneStream, Inc.",Software and IT Services
 RBRK,Software and IT Services
 KFY,Services
 SCI,Services
@@ -160,11 +160,11 @@ PLUG,Electronics and Communications Equipment
 HY,Manufacturing
 MOS,Manufacturing
 PBH,Manufacturing
-,Manufacturing
+Novelis Inc.,Manufacturing
 GPRE,Manufacturing
 SONO,Electronics and Communications Equipment
 ATRC,Instruments and Medical Devices
-,Manufacturing
+"CATALYST PHARMACEUTICALS, INC.",Manufacturing
 ALKS,Manufacturing
 XYL,Manufacturing
 TDAY,Manufacturing
@@ -185,13 +185,13 @@ GME,Retail
 TITN,Retail
 SG,Retail
 BLMN,Retail
-,Finance and Real Estate
+BRIGHTHOUSE LIFE INSURANCE Co,Finance and Real Estate
 WTM,Finance and Real Estate
 CLSK,Finance and Real Estate
-,Finance and Real Estate
+VOYA RETIREMENT INSURANCE & ANNUITY Co,Finance and Real Estate
 VRTS,Finance and Real Estate
 RNR,Finance and Real Estate
-,Finance and Real Estate
+METROPOLITAN LIFE INSURANCE CO,Finance and Real Estate
 CCI,Finance and Real Estate
 EG,Finance and Real Estate
 HDB,Finance and Real Estate
@@ -204,14 +204,14 @@ FINV,Finance and Real Estate
 JFIN,Finance and Real Estate
 BWIN,Finance and Real Estate
 AFRM,Finance and Real Estate
-,Software and IT Services
+ELECTRONIC ARTS INC.,Software and IT Services
 PRGS,Software and IT Services
 CTSH,Software and IT Services
 SPSC,Software and IT Services
 BOX,Software and IT Services
 NRDS,Software and IT Services
 PPLI,Software and IT Services
-,Software and IT Services
+"Clearwater Analytics Holdings, Inc.",Software and IT Services
 HRB,Services
 MCS,Services
 NHC,Services
@@ -225,7 +225,7 @@ CART,Services
 VVX,Services
 SUNB,Services
 TPC,Construction
-,Construction
+BEAZER HOMES USA INC,Construction
 PRIM,Construction
 ORN,Construction
 GIC,Wholesale
@@ -237,127 +237,7 @@ HFFG,Wholesale
 PARR,Mining
 NEM,Mining
 GTE,Mining
-,Mining
-AZZ,Manufacturing
-BC,Manufacturing
-STZ,Manufacturing
-KO,Manufacturing
-CL,Manufacturing
-CXT,Manufacturing
-DIOD,Electronics and Communications Equipment
-,Manufacturing
-ITW,Manufacturing
-IP,Manufacturing
-VHI,Manufacturing
-LXU,Manufacturing
-MAT,Manufacturing
-FIZZ,Manufacturing
-SPXC,Manufacturing
-WGO,Manufacturing
-HAE,Instruments and Medical Devices
-AMGN,Manufacturing
-NEOG,Manufacturing
-SNBRQ,Manufacturing
-OFIX,Instruments and Medical Devices
-ETD,Manufacturing
-NOV,Manufacturing
-CLS,Electronics and Communications Equipment
-SLAB,Electronics and Communications Equipment
-NVDA,Electronics and Communications Equipment
-SWBI,Manufacturing
-EW,Instruments and Medical Devices
-CELH,Manufacturing
-IRTC,Instruments and Medical Devices
-FET,Manufacturing
-GPK,Manufacturing
-DQ,Electronics and Communications Equipment
-TGLS,Manufacturing
-,Manufacturing
-VITL,Manufacturing
-KE,Electronics and Communications Equipment
-OEC,Manufacturing
-DK,Manufacturing
-RPRX,Manufacturing
-CRDO,Electronics and Communications Equipment
-UPC,Manufacturing
-JBI,Manufacturing
-RIVN,Manufacturing
-AAL,Transportation and Communications
-LUMN,Transportation and Communications
-BCO,Transportation and Communications
-TDW,Transportation and Communications
-T,Transportation and Communications
-ALK,Transportation and Communications
-,Transportation and Communications
-TMUS,Transportation and Communications
-,Transportation and Communications
-KNX,Transportation and Communications
-FOXA,Transportation and Communications
-,Utilities
-UTL,Utilities
-EIX,Utilities
-FE,Utilities
-,Utilities
-SR,Utilities
-BBW,Retail
-SPWH,Retail
-SBH,Retail
-OPLN,Retail
-W,Retail
-WING,Retail
-CWH,Retail
-CVNA,Retail
-LOVE,Retail
-NTRS,Finance and Real Estate
-UDR,Finance and Real Estate
-CFG,Finance and Real Estate
-WELL,Finance and Real Estate
-,Finance and Real Estate
-UCB,Finance and Real Estate
-MAC,Finance and Real Estate
-AMT,Finance and Real Estate
-BRK-B,Finance and Real Estate
-BGC,Finance and Real Estate
-IDCC,Finance and Real Estate
-PEB,Finance and Real Estate
-STAG,Finance and Real Estate
-,Finance and Real Estate
-ESRT,Finance and Real Estate
-OUT,Finance and Real Estate
-,Finance and Real Estate
-CI,Finance and Real Estate
-CLOV,Finance and Real Estate
-CRCL,Finance and Real Estate
-PTC,Software and IT Services
-ACIW,Software and IT Services
-VRSN,Software and IT Services
-QLYS,Software and IT Services
-TWLO,Software and IT Services
-EVTC,Software and IT Services
-DV,Software and IT Services
-TASK,Software and IT Services
-CHE,Services
-EXPO,Services
-EFOR,Services
-NSP,Services
-STRA,Services
-CRL,Services
-VCYT,Services
-TRU,Services
-MEDP,Services
-PDD,Services
-RSI,Services
-APG,Services
-AVAH,Services
-PAYO,Services
-TKO,Services
-WSE,Services
-EME,Construction
-SNX,Wholesale
-GPOR,Mining
-MLM,Mining
-RIG,Mining
-KNF,Mining
+EXPRO GROUP HOLDINGS N.V.,Mining
 AWI,Manufacturing
 AVY,Manufacturing
 FMC,Manufacturing
@@ -392,7 +272,7 @@ ACAD,Manufacturing
 ALGN,Instruments and Medical Devices
 ACLS,Manufacturing
 FLO,Manufacturing
-,Manufacturing
+"AMICUS THERAPEUTICS, INC.",Manufacturing
 ALH,Manufacturing
 UAA,Manufacturing
 PM,Manufacturing
@@ -462,24 +342,24 @@ ZS,Software and IT Services
 TISI,Services
 HCA,Services
 ACM,Services
-,Services
+NEW ROYAL HOLDCO I INC.,Services
 ASTH,Services
 ICFI,Services
 MSCI,Services
 BAH,Services
 PGNY,Services
-,Services
+"Premier, Inc.",Services
 BRSL,Services
-,Services
+ACV Auctions Inc.,Services
 PRTH,Services
 PNTG,Services
 SPHR,Services
 INNV,Services
 ULS,Services
 ANDG,Services
-,Agriculture
+DAVEY TREE EXPERT CO,Agriculture
 DMC,Agriculture
-,Construction
+"Tri Pointe Homes, Inc.",Construction
 CAH,Wholesale
 CASK,Wholesale
 CLMB,Wholesale
@@ -488,137 +368,6 @@ ALTG,Wholesale
 SLB,Mining
 OXY,Mining
 OVV,Mining
-APOG,Manufacturing
-DCO,Manufacturing
-KODK,Instruments and Medical Devices
-ECL,Manufacturing
-GIS,Manufacturing
-IBM,Technology Hardware
-LZB,Manufacturing
-,Manufacturing
-LLY,Manufacturing
-NPK,Manufacturing
-RGR,Manufacturing
-HOG,Manufacturing
-QCOM,Electronics and Communications Equipment
-LNN,Manufacturing
-FLEX,Electronics and Communications Equipment
-ESE,Electronics and Communications Equipment
-KAI,Manufacturing
-MYGN,Manufacturing
-AZTA,Manufacturing
-WAB,Manufacturing
-EPC,Manufacturing
-IPGP,Electronics and Communications Equipment
-ITGR,Instruments and Medical Devices
-ALNY,Manufacturing
-FTNT,Technology Hardware
-MPWR,Electronics and Communications Equipment
-AMPH,Manufacturing
-KOP,Manufacturing
-PANW,Technology Hardware
-GNRC,Electronics and Communications Equipment
-,Electronics and Communications Equipment
-TSEOQ,Manufacturing
-DELL,Technology Hardware
-ANET,Technology Hardware
-PMTS,Manufacturing
-,Manufacturing
-AVGO,Electronics and Communications Equipment
-ELAN,Manufacturing
-SYM,Manufacturing
-BLCO,Instruments and Medical Devices
-MMED,Instruments and Medical Devices
-UNP,Transportation and Communications
-NSC,Transportation and Communications
-SSP,Transportation and Communications
-LSTR,Transportation and Communications
-PAA,Transportation and Communications
-SAIA,Transportation and Communications
-NVGS,Transportation and Communications
-GXO,Transportation and Communications
-,Utilities
-WMB,Utilities
-,Utilities
-,Utilities
-ED,Utilities
-EXC,Utilities
-AQN,Utilities
-VG,Utilities
-CRMT,Retail
-BKE,Retail
-PSMT,Retail
-ARCO,Retail
-SFIX,Retail
-BURL,Retail
-BOOT,Retail
-ACI,Retail
-VSXY,Retail
-AKA,Retail
-CINF,Finance and Real Estate
-,Finance and Real Estate
-FHN,Finance and Real Estate
-NNN,Finance and Real Estate
-DGICB,Finance and Real Estate
-CDP,Finance and Real Estate
-KIM,Finance and Real Estate
-ALL,Finance and Real Estate
-ESS,Finance and Real Estate
-FRHC,Finance and Real Estate
-JLL,Finance and Real Estate
-AFG,Finance and Real Estate
-FBP,Finance and Real Estate
-CBRE,Finance and Real Estate
-KRG,Finance and Real Estate
-DRH,Finance and Real Estate
-OPRT,Finance and Real Estate
-RITM,Finance and Real Estate
-HG,Finance and Real Estate
-,Finance and Real Estate
-KNSL,Finance and Real Estate
-STEP,Finance and Real Estate
-TPL,Finance and Real Estate
-UIS,Software and IT Services
-LAWIL,Software and IT Services
-TYL,Software and IT Services
-INTU,Software and IT Services
-CVLT,Software and IT Services
-ASAN,Software and IT Services
-TRIP,Software and IT Services
-RDNW,Software and IT Services
-PCOR,Software and IT Services
-EVER,Software and IT Services
-TEAM,Software and IT Services
-HUYA,Software and IT Services
-MBLY,Software and IT Services
-SAIL,Software and IT Services
-KELYA,Services
-HCSG,Services
-RDNT,Services
-FISV,Services
-MAN,Services
-INCY,Services
-QNST,Services
-MLCO,Services
-V,Services
-LOPE,Services
-H,Services
-TAL,Services
-PXED,Services
-PYPL,Services
-ANGI,Services
-DRVN,Services
-ALIT,Services
-CTVA,Agriculture
-AVO,Agriculture
-VRNO,Agriculture
-LGIH,Construction
-REZI,Wholesale
-SM,Mining
-AR,Mining
-SDRL,Mining
-HESM,Mining
-ACDC,Mining
 AMD,Electronics and Communications Equipment
 ALNT,Instruments and Medical Devices
 PH,Manufacturing
@@ -627,8 +376,8 @@ WLY,Manufacturing
 GNTX,Manufacturing
 ITRI,Instruments and Medical Devices
 SMG,Manufacturing
-,Instruments and Medical Devices
-,Manufacturing
+HOLOGIC INC,Instruments and Medical Devices
+"Cornerstone Building Brands, Inc.",Manufacturing
 DAKT,Manufacturing
 ROK,Instruments and Medical Devices
 PAHC,Manufacturing
@@ -645,11 +394,11 @@ CPRI,Manufacturing
 POST,Manufacturing
 PBF,Manufacturing
 ESI,Manufacturing
-,Electronics and Communications Equipment
+"Qorvo, Inc.",Electronics and Communications Equipment
 AXTA,Manufacturing
 VRT,Electronics and Communications Equipment
 FNKO,Manufacturing
-,Manufacturing
+"Arcosa, Inc.",Manufacturing
 AAWH,Manufacturing
 MEC,Manufacturing
 MIR,Instruments and Medical Devices
@@ -660,7 +409,7 @@ SOLV,Instruments and Medical Devices
 AEBI,Manufacturing
 IRDM,Transportation and Communications
 GSL,Transportation and Communications
-,Transportation and Communications
+"Warner Bros. Discovery, Inc.",Transportation and Communications
 GOGO,Transportation and Communications
 SNDR,Transportation and Communications
 FLX,Transportation and Communications
@@ -670,8 +419,8 @@ AEP,Utilities
 WTRG,Utilities
 D,Utilities
 CWST,Utilities
-,Utilities
-,Utilities
+BERKSHIRE HATHAWAY ENERGY CO,Utilities
+ITC Holdings Corp.,Utilities
 FAST,Retail
 FGPR,Retail
 NSIT,Retail
@@ -713,7 +462,7 @@ KC,Software and IT Services
 NABL,Software and IT Services
 MNDY,Software and IT Services
 YOU,Software and IT Services
-,Services
+ENVIRI LLC,Services
 UPBD,Services
 FIS,Services
 CNK,Services
@@ -724,1009 +473,278 @@ MAX,Services
 MSGE,Services
 PLPC,Construction
 HOV,Construction
-,Construction
+Taylor Morrison Home Corp,Construction
 LGN,Construction
 SEB,Wholesale
-,Wholesale
+GRAYBAR ELECTRIC CO INC,Wholesale
 WKC,Wholesale
 POOL,Wholesale
 DPZ,Wholesale
 HP,Mining
 NINE,Mining
 PHXE-P,Mining
-BIO,Instruments and Medical Devices
-CRS,Manufacturing
-TAP,Manufacturing
-CTS,Electronics and Communications Equipment
-MOG-A,Manufacturing
-MSI,Electronics and Communications Equipment
-PCAR,Manufacturing
-PBI,Technology Hardware
-SON,Manufacturing
-VMI,Manufacturing
-COKE,Manufacturing
-COO,Instruments and Medical Devices
-MGA,Manufacturing
-ALTO,Manufacturing
-IEX,Manufacturing
-REGN,Manufacturing
-BIIB,Manufacturing
-VRTX,Manufacturing
-JBSS,Manufacturing
-GILD,Manufacturing
-FOSL,Instruments and Medical Devices
-EXEL,Manufacturing
-MKSI,Instruments and Medical Devices
-EXTR,Technology Hardware
-INSM,Manufacturing
-MTRN,Manufacturing
-NVMI,Instruments and Medical Devices
-GRMN,Instruments and Medical Devices
-AYI,Electronics and Communications Equipment
-SGI,Manufacturing
-SIMO,Electronics and Communications Equipment
-MWA,Manufacturing
-ADMA,Manufacturing
-FOXF,Manufacturing
-ZWS,Manufacturing
-,Manufacturing
-GPRO,Instruments and Medical Devices
-SXC,Manufacturing
-ELF,Manufacturing
-WLKP,Manufacturing
-,Electronics and Communications Equipment
-AA,Manufacturing
-ACMR,Manufacturing
-JILL,Manufacturing
-NIO,Manufacturing
-TRLV,Manufacturing
-BRBR,Manufacturing
-ESAB,Manufacturing
-UAL,Transportation and Communications
-RCL,Transportation and Communications
-CHRW,Transportation and Communications
-,Transportation and Communications
-NXST,Transportation and Communications
-EE,Utilities
-DDS,Retail
-DIN,Retail
-CVS,Retail
-,Retail
-EAT,Retail
-EZPW,Retail
-QVCG,Retail
-FND,Retail
-RVLV,Retail
-HUM,Finance and Real Estate
-,Finance and Real Estate
-AMP,Finance and Real Estate
-VNO,Finance and Real Estate
-REG,Finance and Real Estate
-SNEX,Finance and Real Estate
-SBAC,Finance and Real Estate
-RHP,Finance and Real Estate
-CNC,Finance and Real Estate
-ARES,Finance and Real Estate
-DLB,Finance and Real Estate
-DEI,Finance and Real Estate
-,Finance and Real Estate
-RM,Finance and Real Estate
-VAC,Finance and Real Estate
-NMIH,Finance and Real Estate
-SPNT,Finance and Real Estate
-BHF,Finance and Real Estate
-PWP,Finance and Real Estate
-CAN,Finance and Real Estate
-ROOT,Finance and Real Estate
-IREN,Finance and Real Estate
-BAM,Finance and Real Estate
-PSN,Software and IT Services
-MTCH,Software and IT Services
-PEGA,Software and IT Services
-NTCT,Software and IT Services
-BIDU,Software and IT Services
-VEEV,Software and IT Services
-ALRM,Software and IT Services
-DOCN,Software and IT Services
-UPWK,Software and IT Services
-IBEX,Software and IT Services
-CLVT,Software and IT Services
-PLTK,Software and IT Services
-BZ,Software and IT Services
-GHC,Services
-PAYX,Services
-MGM,Services
-USPH,Services
-CSGP,Services
-,Services
-WLDN,Services
-EDU,Services
-THRY,Services
-RRR,Services
-HTZ,Services
-HGV,Services
-OSW,Services
-LFST,Services
-TIC,Services
-FIX,Construction
-MCK,Wholesale
-CHEF,Wholesale
-USFD,Wholesale
-HOS,Mining
-DVN,Mining
-MTDR,Mining
-CRGY,Mining
-DEC,Mining
-WBI,Mining
-VNOM,Mining
-SWKS,Electronics and Communications Equipment
-EPAC,Manufacturing
-CMI,Manufacturing
-FLS,Manufacturing
-HAS,Manufacturing
-HNI,Manufacturing
-MAS,Manufacturing
-MLKN,Manufacturing
-MYE,Manufacturing
-NUE,Manufacturing
-SGC,Manufacturing
-WDFC,Manufacturing
-MRK,Manufacturing
-KALU,Manufacturing
-MMSI,Instruments and Medical Devices
-TRMB,Instruments and Medical Devices
-MTX,Manufacturing
-JBL,Electronics and Communications Equipment
-OMCL,Technology Hardware
-SDSYA,Manufacturing
-WLK,Manufacturing
-,Manufacturing
-JBTM,Manufacturing
-P,Technology Hardware
-WRBY,Instruments and Medical Devices
-UI,Electronics and Communications Equipment
-ZTS,Manufacturing
-MDT,Instruments and Medical Devices
-PENG,Electronics and Communications Equipment
-ENR,Electronics and Communications Equipment
-FTI,Manufacturing
-VREX,Electronics and Communications Equipment
-EYE,Instruments and Medical Devices
-CRSR,Technology Hardware
-BBIO,Manufacturing
-CARR,Manufacturing
-VNT,Instruments and Medical Devices
-RLX,Manufacturing
-CRLBF,Manufacturing
-FLNC,Electronics and Communications Equipment
-ODD,Manufacturing
-LOT,Manufacturing
-NATL,Technology Hardware
-NSRX,Manufacturing
-Q,Electronics and Communications Equipment
-GEL,Transportation and Communications
-CHTR,Transportation and Communications
-,Transportation and Communications
-VTOL,Transportation and Communications
-PANL,Transportation and Communications
-,Transportation and Communications
-DINO,Transportation and Communications
-LNG,Utilities
-PEG,Utilities
-IDA,Utilities
-,Utilities
-KR,Retail
-MCD,Retail
-SHW,Retail
-HVT,Retail
-BBWI,Retail
-SIG,Retail
-URBN,Retail
-TSCO,Retail
-DLTR,Retail
-ZUMZ,Retail
-BJ,Retail
-SFM,Retail
-OLLI,Retail
-YUMC,Retail
-YI,Retail
-GRDN,Retail
-WRB,Finance and Real Estate
-CNA,Finance and Real Estate
-USB,Finance and Real Estate
-BRO,Finance and Real Estate
-TRV,Finance and Real Estate
-KEY,Finance and Real Estate
-JEF,Finance and Real Estate
-JOE,Finance and Real Estate
-,Finance and Real Estate
-CB,Finance and Real Estate
-HIW,Finance and Real Estate
-SVC,Finance and Real Estate
-ANG-PD,Finance and Real Estate
-ELV,Finance and Real Estate
-MPT,Finance and Real Estate
-EXR,Finance and Real Estate
-HCI,Finance and Real Estate
-APLE,Finance and Real Estate
-COLD,Finance and Real Estate
-NTB,Finance and Real Estate
-NMRK,Finance and Real Estate
-FUTU,Finance and Real Estate
-BKKT,Finance and Real Estate
-,Finance and Real Estate
-BOW,Finance and Real Estate
-FDS,Software and IT Services
-MANH,Software and IT Services
-LDOS,Software and IT Services
-DUOL,Software and IT Services
-SABR,Software and IT Services
-NAVN,Software and IT Services
-TEM,Software and IT Services
-BMBL,Software and IT Services
-ZETA,Software and IT Services
-ROL,Services
-EHC,Services
-CNTY,Services
-RBA,Services
-CRAI,Services
-NFLX,Services
-,Services
-BR,Services
-AMC,Services
-FUBO,Services
-WH,Services
-AGL,Services
-GENI,Services
-PAY,Services
-,Services
-LTH,Services
-DOLE,Agriculture
-MHO,Construction
-DFH,Construction
-SLND,Construction
-AVT,Wholesale
-WSO,Wholesale
-BXC,Wholesale
-BCC,Wholesale
-FERG,Wholesale
-CMP,Mining
-LBRT,Mining
-CODQL,Mining
-MNR,Mining
-BA,Manufacturing
-BF-B,Manufacturing
-HUBB,Electronics and Communications Equipment
-LECO,Manufacturing
-LPX,Manufacturing
-MOV,Instruments and Medical Devices
-OLN,Manufacturing
-OXM,Manufacturing
-SMP,Manufacturing
-,Manufacturing
-PLXS,Electronics and Communications Equipment
-PPC,Manufacturing
-SYNA,Electronics and Communications Equipment
-JCI,Manufacturing
-ZBRA,Manufacturing
-UFPT,Instruments and Medical Devices
-MPAA,Manufacturing
-SAM,Manufacturing
-SRI,Manufacturing
-BMRN,Manufacturing
-IMMR,Technology Hardware
-TDY,Instruments and Medical Devices
-VC,Manufacturing
-GKOS,Instruments and Medical Devices
-CCK,Manufacturing
-GMED,Instruments and Medical Devices
-KRO,Manufacturing
-FSLR,Electronics and Communications Equipment
-CROX,Manufacturing
-OC,Manufacturing
-CVI,Manufacturing
-PSX,Manufacturing
-PRGO,Manufacturing
-INSP,Instruments and Medical Devices
-CC,Manufacturing
-LITE,Electronics and Communications Equipment
-HCM,Manufacturing
-KNSA,Manufacturing
-HRMY,Manufacturing
-DRS,Instruments and Medical Devices
-PHIN,Manufacturing
-ARM,Electronics and Communications Equipment
-CLMT,Manufacturing
-PRMB,Manufacturing
-IDT,Transportation and Communications
-TEN,Transportation and Communications
-SFL,Transportation and Communications
-ALGT,Transportation and Communications
-CALX,Transportation and Communications
-TNK,Transportation and Communications
-,Transportation and Communications
-VRRM,Transportation and Communications
-OPTU,Transportation and Communications
-,Utilities
-ATO,Utilities
-PNW,Utilities
-NRG,Utilities
-OGE,Utilities
-CQP,Utilities
-,Utilities
-XIFR,Utilities
-NFE,Utilities
-CTRI,Utilities
-HD,Retail
-KSS,Retail
-COST,Retail
-BJRI,Retail
-LAD,Retail
-CMG,Retail
-CBRL,Retail
-NXH,Retail
-ABG,Retail
-FWRG,Retail
-AXP,Finance and Real Estate
-CRD-A,Finance and Real Estate
-PGR,Finance and Real Estate
-WY,Finance and Real Estate
-OHI,Finance and Real Estate
-FR,Finance and Real Estate
-SLG,Finance and Real Estate
-PDM,Finance and Real Estate
-PLD,Finance and Real Estate
-,Finance and Real Estate
-IBKR,Finance and Real Estate
-PSA,Finance and Real Estate
-LPLA,Finance and Real Estate
-MMI,Finance and Real Estate
-HOOD,Finance and Real Estate
-OPEN,Finance and Real Estate
-HGTY,Finance and Real Estate
-PGY,Finance and Real Estate
-JAN,Finance and Real Estate
-JKHY,Software and IT Services
-APLD,Software and IT Services
-EPAM,Software and IT Services
-RNG,Software and IT Services
-TEAD,Software and IT Services
-CARG,Software and IT Services
-ATHM,Software and IT Services
-SNAP,Software and IT Services
-WIX,Software and IT Services
-S,Software and IT Services
-GDDY,Software and IT Services
-GTLB,Software and IT Services
-VERX,Software and IT Services
-EVCM,Software and IT Services
-WAY,Software and IT Services
-NIQ,Software and IT Services
-EFX,Services
-CAR,Services
-FICO,Services
-,Services
-URI,Services
-CRTO,Services
-FTAI,Services
-CZR,Services
-ZG,Services
-SE,Services
-IQ,Services
-,Agriculture
-NVR,Construction
-KBR,Construction
-RUN,Construction
-ROAD,Construction
-UVV,Wholesale
-VSTS,Wholesale
-VAL,Mining
-ARLP,Mining
-PUMP,Mining
-BORR,Mining
-BKV,Mining
-AESI,Mining
-AVD,Manufacturing
-BDX,Instruments and Medical Devices
-CW,Manufacturing
-MAGN,Manufacturing
-GT,Manufacturing
-INTC,Electronics and Communications Equipment
-VYX,Technology Hardware
-PG,Manufacturing
-MLI,Manufacturing
-SFD,Manufacturing
-TKR,Manufacturing
-UFI,Manufacturing
-VFC,Manufacturing
-SXT,Manufacturing
-LCII,Manufacturing
-COHR,Instruments and Medical Devices
-IONS,Manufacturing
-ARWR,Manufacturing
-DECK,Manufacturing
-EXP,Manufacturing
-MTD,Instruments and Medical Devices
-LII,Manufacturing
-KTOS,Manufacturing
-TREX,Manufacturing
-NEU,Manufacturing
-AOSL,Electronics and Communications Equipment
-MTSI,Electronics and Communications Equipment
-FBIN,Manufacturing
-APTV,Manufacturing
-KN,Electronics and Communications Equipment
-DNOW,Manufacturing
-,Instruments and Medical Devices
-ICHR,Electronics and Communications Equipment
-ADNT,Manufacturing
-BKR,Manufacturing
-AMRX,Manufacturing
-TLRY,Manufacturing
-FIGS,Manufacturing
-CR,Manufacturing
-SARO,Manufacturing
-FLOC,Manufacturing
-XPO,Transportation and Communications
-IHRT,Transportation and Communications
-LBTYA,Transportation and Communications
-VSNT,Transportation and Communications
-LNT,Utilities
-,Utilities
-HTO,Utilities
-,Utilities
-CLH,Utilities
-PPL,Utilities
-,Utilities
-,Utilities
-GAP,Retail
-LOW,Retail
-JACK,Retail
-CAKE,Retail
-PLCEQ,Retail
-SAH,Retail
-GCT,Retail
-BROS,Retail
-ALLY,Finance and Real Estate
-EGP,Finance and Real Estate
-SCHW,Finance and Real Estate
-VTR,Finance and Real Estate
-SPG,Finance and Real Estate
-PRU,Finance and Real Estate
-SAFT,Finance and Real Estate
-AHT,Finance and Real Estate
-AHL-PD,Finance and Real Estate
-EVR,Finance and Real Estate
-,Finance and Real Estate
-SBRA,Finance and Real Estate
-,Finance and Real Estate
-BLK,Finance and Real Estate
-ADP,Software and IT Services
-PINS,Software and IT Services
-NBIS,Software and IT Services
-GWRE,Software and IT Services
-PCTY,Software and IT Services
-OKTA,Software and IT Services
-GLBE,Software and IT Services
-TBLA,Software and IT Services
-NCNO,Software and IT Services
-MTN,Services
-OPCH,Services
-MA,Services
-AMN,Services
-HURN,Services
-WMG,Services
-BABA,Services
-MSC,Services
-GOTU,Services
-STLN,Services
-LUCK,Services
-BTSG,Services
-DKNG,Services
-CAI,Services
-LION,Services
-FLR,Construction
-,Construction
-GPC,Wholesale
-COR,Wholesale
-CLF,Mining
-FCX,Mining
-KOS,Mining
-RNGR,Mining
-CLB,Mining
-ADM,Manufacturing
-CAT,Manufacturing
-CAG,Manufacturing
-DBD,Technology Hardware
-MEI,Electronics and Communications Equipment
-WWD,Electronics and Communications Equipment
-WOR,Manufacturing
-DE,Manufacturing
-TILE,Manufacturing
-CTAS,Manufacturing
-TTC,Manufacturing
-BRC,Manufacturing
-MNST,Manufacturing
-THRM,Manufacturing
-DAR,Manufacturing
-HELE,Electronics and Communications Equipment
-RMD,Instruments and Medical Devices
-ATI,Manufacturing
-LOGI,Technology Hardware
-AME,Instruments and Medical Devices
-INVX,Manufacturing
-ON,Electronics and Communications Equipment
-JHX,Manufacturing
-CMPR,Manufacturing
-COLL,Manufacturing
-PLOW,Manufacturing
-CVGI,Manufacturing
-TSLA,Manufacturing
-MERCQ,Manufacturing
-PCRX,Manufacturing
-UAN,Manufacturing
-QUAD,Manufacturing
-LYB,Manufacturing
-SUN,Manufacturing
-CSTM,Manufacturing
-MTUS,Manufacturing
-SUPN,Manufacturing
-JELD,Manufacturing
-KTB,Manufacturing
-REYN,Manufacturing
-RKLB,Manufacturing
-EMBC,Instruments and Medical Devices
-,Transportation and Communications
-EXPE,Transportation and Communications
-SBLK,Transportation and Communications
-AMCX,Transportation and Communications
-NFG,Utilities
-ES,Utilities
-AVA,Utilities
-WEC,Utilities
-OKE,Utilities
-CNP,Utilities
-,Utilities
-VLGEA,Retail
-SPH,Retail
-FLWS,Retail
-CTRN,Retail
-DBI,Retail
-PRTS,Retail
-NGVC,Retail
-WOOF,Retail
-SVV,Retail
-AFL,Finance and Real Estate
-AIG,Finance and Real Estate
-CUZ,Finance and Real Estate
-MRSH,Finance and Real Estate
-ORI,Finance and Real Estate
-DOC,Finance and Real Estate
-FCNCA,Finance and Real Estate
-RGA,Finance and Real Estate
-CASH,Finance and Real Estate
-SUI,Finance and Real Estate
-CIGI,Finance and Real Estate
-MET,Finance and Real Estate
-EQIX,Finance and Real Estate
-CME,Finance and Real Estate
-HR,Finance and Real Estate
-EIG,Finance and Real Estate
-RILY,Finance and Real Estate
-PRI,Finance and Real Estate
-AGNT,Finance and Real Estate
-OSCR,Finance and Real Estate
-PLGO,Finance and Real Estate
-EPRT,Finance and Real Estate
-CHYM,Finance and Real Estate
-JXN,Finance and Real Estate
-BNT,Finance and Real Estate
-FG,Finance and Real Estate
-ARX,Finance and Real Estate
-FIGR,Finance and Real Estate
-TTWO,Software and IT Services
-,Software and IT Services
-PLTR,Software and IT Services
-APPF,Software and IT Services
-APPN,Software and IT Services
-INTA,Software and IT Services
-PAYC,Software and IT Services
-NTNX,Software and IT Services
-TENB,Software and IT Services
-TTD,Software and IT Services
-BRZE,Software and IT Services
-CARS,Software and IT Services
-DXC,Software and IT Services
-PATH,Software and IT Services
-CCC,Software and IT Services
-NTSK,Software and IT Services
-VSEC,Services
-TTEC,Services
-CHH,Services
-CPAY,Services
-LINC,Services
-HRI,Services
-HQY,Services
-PRKS,Services
-HLT,Services
-ADV,Services
-PSFE,Services
-MBGL,Services
-GTBIF,Agriculture
-MTZ,Construction
-IESC,Construction
-HWKN,Wholesale
-RS,Wholesale
-SCSC,Wholesale
-DXPE,Wholesale
-QXO,Wholesale
-CNM,Wholesale
-EXE,Mining
-CNX,Mining
-FANG,Mining
-CECO,Manufacturing
-HWM,Manufacturing
-ATRO,Manufacturing
-BCPC,Manufacturing
-BAX,Instruments and Medical Devices
-BMY,Manufacturing
-RVTY,Instruments and Medical Devices
-GE,Electronics and Communications Equipment
-HSY,Manufacturing
-MOD,Manufacturing
-POWL,Electronics and Communications Equipment
-AOS,Electronics and Communications Equipment
-SPB,Electronics and Communications Equipment
-NKE,Manufacturing
-ONTO,Instruments and Medical Devices
-OI,Manufacturing
-TRS,Manufacturing
-,Manufacturing
-BDC,Manufacturing
-GBX,Manufacturing
-ADTN,Electronics and Communications Equipment
-EAF,Electronics and Communications Equipment
-CIEN,Electronics and Communications Equipment
-AMKR,Electronics and Communications Equipment
-COLM,Manufacturing
-ILMN,Instruments and Medical Devices
-ENOV,Instruments and Medical Devices
-ENPH,Electronics and Communications Equipment
-GM,Manufacturing
-VISN,Electronics and Communications Equipment
-ETN,Manufacturing
-AXSM,Manufacturing
-BW,Manufacturing
-GOLF,Manufacturing
-AVTR,Instruments and Medical Devices
-MRVL,Electronics and Communications Equipment
-COOK,Electronics and Communications Equipment
-CDRE,Instruments and Medical Devices
-GEHC,Instruments and Medical Devices
-VLTO,Instruments and Medical Devices
-WS,Manufacturing
-RAL,Instruments and Medical Devices
-CTGG,Transportation and Communications
-LUV,Transportation and Communications
-ATNI,Transportation and Communications
-SEAL-PA,Transportation and Communications
-NMM,Transportation and Communications
-INSW,Transportation and Communications
-SOBO,Transportation and Communications
-GLIBA,Transportation and Communications
-,Utilities
-CMS,Utilities
-WES,Utilities
-KMX,Retail
-PLAY,Retail
-REAL,Retail
-SHAK,Retail
-BNED,Retail
-LESLQ,Retail
-BEN,Finance and Real Estate
-,Finance and Real Estate
-AON,Finance and Real Estate
-O,Finance and Real Estate
-PRK,Finance and Real Estate
-CACC,Finance and Real Estate
-CBL,Finance and Real Estate
-,Finance and Real Estate
-SSRM,Finance and Real Estate
-,Finance and Real Estate
-AMG,Finance and Real Estate
-MORN,Finance and Real Estate
-GLRE,Finance and Real Estate
-ATLC,Finance and Real Estate
-STWD,Finance and Real Estate
-JRVR,Finance and Real Estate
-AHR,Finance and Real Estate
-BSTT,Finance and Real Estate
-VICI,Finance and Real Estate
-TIGR,Finance and Real Estate
-IGIC,Finance and Real Estate
-NICE,Software and IT Services
-EGHT,Software and IT Services
-CRM,Software and IT Services
-DBX,Software and IT Services
-BILI,Software and IT Services
-APP,Software and IT Services
-FROG,Software and IT Services
-RXT,Software and IT Services
-U,Software and IT Services
-KVYO,Software and IT Services
-,Services
-BYD,Services
-LH,Services
-ENSG,Services
-,Services
-,Services
-YELP,Services
-ACN,Services
-CVEO,Services
-ONT,Services
-BALY,Services
-CTEV,Services
-,Services
-BATRA,Services
-AMTM,Services
-MYRG,Construction
-PWR,Construction
-,Construction
-CCS,Construction
-GWW,Wholesale
-ANDE,Wholesale
-WLFC,Wholesale
-LKQ,Wholesale
-,Mining
-NE,Mining
-ABT,Manufacturing
-ADI,Electronics and Communications Equipment
-DAN,Manufacturing
-GD,Manufacturing
-GGG,Manufacturing
-IFF,Manufacturing
-PKOH,Manufacturing
-TFX,Instruments and Medical Devices
-TNC,Manufacturing
-TEX,Manufacturing
-,Manufacturing
-RPM,Manufacturing
-DHR,Instruments and Medical Devices
-LRCX,Manufacturing
-CALY,Manufacturing
-SLGN,Manufacturing
-ALG,Manufacturing
-NBIX,Manufacturing
-CMCO,Manufacturing
-,Manufacturing
-STLD,Manufacturing
-ANIP,Manufacturing
-UTHR,Manufacturing
-MDGL,Manufacturing
-JAZZ,Manufacturing
-SMCI,Technology Hardware
-NX,Manufacturing
-RARE,Manufacturing
-BE,Electronics and Communications Equipment
-MRNA,Manufacturing
-IR,Manufacturing
-CRCT,Manufacturing
-GEV,Electronics and Communications Equipment
-MDLN,Instruments and Medical Devices
-ARXS,Manufacturing
-GTN,Transportation and Communications
-VZ,Transportation and Communications
-FWRD,Transportation and Communications
-FDX,Transportation and Communications
-ZD,Transportation and Communications
-RLGT,Transportation and Communications
-ULH,Transportation and Communications
-,Transportation and Communications
-SO,Utilities
-HE,Utilities
-NJR,Utilities
-PCG,Utilities
-CWT,Utilities
-TRGP,Utilities
-AM,Utilities
-KNTK,Utilities
-CATO,Retail
-TGT,Retail
-DG,Retail
-DRI,Retail
-VIPS,Retail
-BZUN,Retail
-PTRN,Retail
-DDL,Retail
-JPM,Finance and Real Estate
-UFCS,Finance and Real Estate
-GL,Finance and Real Estate
-AJG,Finance and Real Estate
-,Finance and Real Estate
-,Finance and Real Estate
-MTG,Finance and Real Estate
-IRM,Finance and Real Estate
-,Finance and Real Estate
-RIOT,Finance and Real Estate
-PRAA,Finance and Real Estate
-DLR,Finance and Real Estate
-HLNE,Finance and Real Estate
-ESNT,Finance and Real Estate
-ATH-PA,Finance and Real Estate
-INVH,Finance and Real Estate
-PLMR,Finance and Real Estate
-SOFI,Finance and Real Estate
-GCMG,Finance and Real Estate
-ALHC,Finance and Real Estate
-DAVE,Finance and Real Estate
-JCAP,Finance and Real Estate
-SNPS,Software and IT Services
-HUBS,Software and IT Services
-QTWO,Software and IT Services
-DDOG,Software and IT Services
-TTAN,Software and IT Services
-SNOW,Software and IT Services
-DT,Software and IT Services
-GDRX,Software and IT Services
-KD,Software and IT Services
-OMC,Services
-MNRO,Services
-STGW,Services
-MCRI,Services
-LAUR,Services
-DVA,Services
-MAR,Services
-GPN,Services
-EXLS,Services
-LYV,Services
-ETSY,Services
-IQV,Services
-NUTX,Services
-XMTR,Services
-CNDT,Services
-ADT,Services
-ARDT,Services
-LYFT,Services
-HIMS,Services
-FOUR,Services
-KLC,Services
-GETYQ,Services
-CON,Services
-PHM,Construction
-STRL,Construction
-GRBK,Construction
-BANL,Wholesale
-MUR,Mining
-WTI,Mining
-PR,Mining
-WTTR,Mining
-AMR,Mining
-CNR,Mining
-KLXE,Mining
-DLX,Manufacturing
-BOOM,Manufacturing
-F,Manufacturing
-GFF,Manufacturing
-MZTI,Manufacturing
-PATK,Manufacturing
-PVH,Manufacturing
-SMTC,Electronics and Communications Equipment
-SKY,Manufacturing
-VSH,Electronics and Communications Equipment
-WHR,Electronics and Communications Equipment
-HXL,Manufacturing
-CSL,Manufacturing
-APH,Electronics and Communications Equipment
-MCHP,Electronics and Communications Equipment
-ICUI,Instruments and Medical Devices
-BHC,Manufacturing
-TWI,Manufacturing
-SSD,Manufacturing
-PII,Manufacturing
-STRT,Manufacturing
-TGTX,Manufacturing
-NTAP,Technology Hardware
-VATE,Manufacturing
-RL,Manufacturing
-CORT,Manufacturing
-HUN,Manufacturing
-RBC,Manufacturing
-,Manufacturing
-,Manufacturing
-BVS,Instruments and Medical Devices
-LW,Manufacturing
-TXG,Instruments and Medical Devices
-LCID,Manufacturing
-YSG,Manufacturing
-SWIM,Manufacturing
-MH,Manufacturing
-SN,Electronics and Communications Equipment
-BG,Manufacturing
-FPS,Electronics and Communications Equipment
-GATX,Transportation and Communications
-CSX,Transportation and Communications
-,Transportation and Communications
-HTLD,Transportation and Communications
-TK,Transportation and Communications
-UPS,Transportation and Communications
-CPK,Utilities
-POR,Utilities
-SRE,Utilities
-EPD,Utilities
-OTTR,Utilities
-CWEN,Utilities
-VST,Utilities
-DTM,Utilities
-NWE,Utilities
-SMC,Utilities
-WMT,Retail
-WMK,Retail
-AN,Retail
-SBUX,Retail
-RUSHA,Retail
-GPI,Retail
-LKNCY,Retail
-C,Finance and Real Estate
-KMPR,Finance and Real Estate
-ONIT,Finance and Real Estate
-HIG,Finance and Real Estate
-CRVL,Finance and Real Estate
-MAA,Finance and Real Estate
-WPC,Finance and Real Estate
-BXP,Finance and Real Estate
-EPR,Finance and Real Estate
-DHC,Finance and Real Estate
-NDAQ,Finance and Real Estate
-MOH,Finance and Real Estate
-CNO,Finance and Real Estate
-MKTX,Finance and Real Estate
-LAZ,Finance and Real Estate
-BNY,Finance and Real Estate
-REXR,Finance and Real Estate
-CANG,Finance and Real Estate
-LINE,Finance and Real Estate
-TPG,Finance and Real Estate
-,Finance and Real Estate
-MRP,Finance and Real Estate
-NTES,Software and IT Services
-DOCU,Software and IT Services
-WDAY,Software and IT Services
-SSNC,Software and IT Services
-MQ,Software and IT Services
-SSTK,Software and IT Services
-FIG,Software and IT Services
-ZM,Software and IT Services
-SHOP,Software and IT Services
-MGNI,Software and IT Services
-MOMO,Software and IT Services
-COUR,Software and IT Services
-GOOGL,Software and IT Services
-SPGI,Services
-EBAY,Services
-,Services
-ACHC,Services
-PK,Services
-PLNT,Services
-AHCO,Services
-PRG,Services
-FUN,Services
-KBH,Construction
-MTRX,Construction
-DHI,Construction
-IBP,Construction
-ARW,Wholesale
-CENT,Wholesale
-HSIC,Wholesale
-MSM,Wholesale
-INGM,Wholesale
-NPT,Wholesale
-OII,Mining
-CDE,Mining
-RRC,Mining
-SCCO,Mining
-NOG,Mining
-NBR,Mining
-CHRD,Mining
+AZZ,Manufacturing
+BC,Manufacturing
+STZ,Manufacturing
+KO,Manufacturing
+CL,Manufacturing
+CXT,Manufacturing
+DIOD,Electronics and Communications Equipment
+EXXON MOBIL CORP,Manufacturing
+ITW,Manufacturing
+IP,Manufacturing
+VHI,Manufacturing
+LXU,Manufacturing
+MAT,Manufacturing
+FIZZ,Manufacturing
+SPXC,Manufacturing
+WGO,Manufacturing
+HAE,Instruments and Medical Devices
+AMGN,Manufacturing
+NEOG,Manufacturing
+SNBRQ,Manufacturing
+OFIX,Instruments and Medical Devices
+ETD,Manufacturing
+NOV,Manufacturing
+CLS,Electronics and Communications Equipment
+SLAB,Electronics and Communications Equipment
+NVDA,Electronics and Communications Equipment
+SWBI,Manufacturing
+EW,Instruments and Medical Devices
+CELH,Manufacturing
+IRTC,Instruments and Medical Devices
+FET,Manufacturing
+GPK,Manufacturing
+DQ,Electronics and Communications Equipment
+TGLS,Manufacturing
+PBF Holding Co LLC,Manufacturing
+VITL,Manufacturing
+KE,Electronics and Communications Equipment
+OEC,Manufacturing
+DK,Manufacturing
+RPRX,Manufacturing
+CRDO,Electronics and Communications Equipment
+UPC,Manufacturing
+JBI,Manufacturing
+RIVN,Manufacturing
+AAL,Transportation and Communications
+LUMN,Transportation and Communications
+BCO,Transportation and Communications
+TDW,Transportation and Communications
+T,Transportation and Communications
+ALK,Transportation and Communications
+CCO HOLDINGS LLC,Transportation and Communications
+TMUS,Transportation and Communications
+TransMontaigne Partners LLC,Transportation and Communications
+KNX,Transportation and Communications
+FOXA,Transportation and Communications
+JERSEY CENTRAL POWER & LIGHT CO,Utilities
+UTL,Utilities
+EIX,Utilities
+FE,Utilities
+PUGET ENERGY INC /WA,Utilities
+SR,Utilities
+BBW,Retail
+SPWH,Retail
+SBH,Retail
+OPLN,Retail
+W,Retail
+WING,Retail
+CWH,Retail
+CVNA,Retail
+LOVE,Retail
+NTRS,Finance and Real Estate
+UDR,Finance and Real Estate
+CFG,Finance and Real Estate
+WELL,Finance and Real Estate
+JONES FINANCIAL COMPANIES LLLP,Finance and Real Estate
+UCB,Finance and Real Estate
+MAC,Finance and Real Estate
+AMT,Finance and Real Estate
+BRK-B,Finance and Real Estate
+BGC,Finance and Real Estate
+IDCC,Finance and Real Estate
+PEB,Finance and Real Estate
+STAG,Finance and Real Estate
+Howard Hughes Corp,Finance and Real Estate
+ESRT,Finance and Real Estate
+OUT,Finance and Real Estate
+National Storage Affiliates Trust,Finance and Real Estate
+CI,Finance and Real Estate
+CLOV,Finance and Real Estate
+CRCL,Finance and Real Estate
+PTC,Software and IT Services
+ACIW,Software and IT Services
+VRSN,Software and IT Services
+QLYS,Software and IT Services
+TWLO,Software and IT Services
+EVTC,Software and IT Services
+DV,Software and IT Services
+TASK,Software and IT Services
+CHE,Services
+EXPO,Services
+EFOR,Services
+NSP,Services
+STRA,Services
+CRL,Services
+VCYT,Services
+TRU,Services
+MEDP,Services
+PDD,Services
+RSI,Services
+APG,Services
+AVAH,Services
+PAYO,Services
+TKO,Services
+WSE,Services
+EME,Construction
+SNX,Wholesale
+GPOR,Mining
+MLM,Mining
+RIG,Mining
+KNF,Mining
+CBT,Manufacturing
+EMR,Electronics and Communications Equipment
+MTW,Manufacturing
+MSA,Instruments and Medical Devices
+PPG,Manufacturing
+KWR,Manufacturing
+LEVI,Manufacturing
+TSN,Manufacturing
+WST,Instruments and Medical Devices
+ITT,Manufacturing
+KLAC,Instruments and Medical Devices
+AAPL,Technology Hardware
+CNMD,Instruments and Medical Devices
+MHK,Manufacturing
+WNC,Manufacturing
+ATR,Manufacturing
+HAIN,Manufacturing
+SHOO,Manufacturing
+WAT,Instruments and Medical Devices
+ISRG,Instruments and Medical Devices
+CRI,Manufacturing
+AXON,Manufacturing
+ENTG,Manufacturing
+MDLZ,Manufacturing
+ZBH,Instruments and Medical Devices
+TDG,Manufacturing
+BGS,Manufacturing
+KDP,Manufacturing
+SEDG,Electronics and Communications Equipment
+TNDM,Instruments and Medical Devices
+SSYS,Technology Hardware
+FRPT,Manufacturing
+NVCR,Instruments and Medical Devices
+DD,Manufacturing
+GTES,Manufacturing
+NVT,Manufacturing
+GTX,Manufacturing
+ALAB,Electronics and Communications Equipment
+STE,Instruments and Medical Devices
+LI,Manufacturing
+OGN,Manufacturing
+TE,Electronics and Communications Equipment
+AMRZ,Manufacturing
+MATX,Transportation and Communications
+TEGNA INC,Transportation and Communications
+RJET,Transportation and Communications
+JBLU,Transportation and Communications
+DAC,Transportation and Communications
+MPLX,Transportation and Communications
+UP,Transportation and Communications
+ETR,Utilities
+WM,Utilities
+OLD DOMINION ELECTRIC COOPERATIVE,Utilities
+AWR,Utilities
+TXNM,Utilities
+NGL,Utilities
+CEG,Utilities
+WEN,Retail
+PZZA,Retail
+SGU,Retail
+AAP,Retail
+FIVE,Retail
+TXRH,Retail
+BLDR,Retail
+"Old QVC Group, Inc.",Retail
+STKS,Retail
+ULTA,Retail
+QSR,Retail
+GO,Retail
+CPNG,Retail
+UNM,Finance and Real Estate
+FRT,Finance and Real Estate
+LNC,Finance and Real Estate
+APPS,Finance and Real Estate
+"General Motors Financial Company, Inc.",Finance and Real Estate
+ELS,Finance and Real Estate
+ERIE,Finance and Real Estate
+"Apartment Income REIT, L.P.",Finance and Real Estate
+KRC,Finance and Real Estate
+EQH,Finance and Real Estate
+FOR,Finance and Real Estate
+FAF,Finance and Real Estate
+MARA,Finance and Real Estate
+RLJ,Finance and Real Estate
+ESBA,Finance and Real Estate
+BHR,Finance and Real Estate
+HRTG,Finance and Real Estate
+SWDR,Finance and Real Estate
+SLQT,Finance and Real Estate
+OPAD,Finance and Real Estate
+DOUG,Finance and Real Estate
+CRBG,Finance and Real Estate
+"LiveRamp Holdings, Inc.",Software and IT Services
+ADBE,Software and IT Services
+GEN,Software and IT Services
+BSY,Software and IT Services
+FIVN,Software and IT Services
+NOW,Software and IT Services
+XYZ,Software and IT Services
+BAND,Software and IT Services
+FRSH,Software and IT Services
+RPD,Software and IT Services
+CXM,Software and IT Services
+TOST,Software and IT Services
+SOHU,Software and IT Services
+SKIL,Software and IT Services
+THC,Services
+R,Services
+RHI,Services
+UHS,Services
+CVSA,Services
+TTEK,Services
+FCN,Services
+KFRC,Services
+TNET,Services
+MMS,Services
+ICLR,Services
+MELI,Services
+EXACT SCIENCES CORP,Services
+UTI,Services
+WU,Services
+G,Services
+TDOC,Services
+GH,Services
+NTRA,Services
+EVH,Services
+MSGK,Services
+WSC,Services
+DFIN,Services
+EQPT,Services
+CNXC,Services
+ATAT,Services
+DY,Construction
+AGX,Construction
+WCC,Wholesale
+UNFI,Wholesale
+SITE,Wholesale
+ASH,Wholesale
+EQT,Mining
+"CONTINENTAL RESOURCES, INC",Mining
+PTEN,Mining
+TALO,Mining
 AMAT,Electronics and Communications Equipment
 CLX,Manufacturing
 GLW,Manufacturing
@@ -1753,7 +771,7 @@ EMN,Manufacturing
 ALB,Manufacturing
 TSEM,Electronics and Communications Equipment
 LMT,Manufacturing
-,Instruments and Medical Devices
+MASIMO CORP,Instruments and Medical Devices
 OPK,Manufacturing
 MATV,Manufacturing
 FORM,Electronics and Communications Equipment
@@ -1768,7 +786,7 @@ PEN,Instruments and Medical Devices
 CF,Manufacturing
 CODI,Manufacturing
 FN,Electronics and Communications Equipment
-,Manufacturing
+"TPI COMPOSITES, INC",Manufacturing
 TT,Instruments and Medical Devices
 LNTH,Manufacturing
 BLBD,Manufacturing
@@ -1782,10 +800,10 @@ OTIS,Electronics and Communications Equipment
 WEST,Manufacturing
 HLLY,Manufacturing
 ATMU,Manufacturing
-,Manufacturing
+Kenvue Inc.,Manufacturing
 SW,Manufacturing
 SUNC,Manufacturing
-,Transportation and Communications
+CINCINNATI BELL INC,Transportation and Communications
 EXPD,Transportation and Communications
 VSAT,Transportation and Communications
 SIRI,Transportation and Communications
@@ -1795,10 +813,10 @@ ULCC,Transportation and Communications
 CMDB,Transportation and Communications
 AEE,Utilities
 RSG,Utilities
-,Utilities
+ONCOR ELECTRIC DELIVERY CO LLC,Utilities
 ET,Utilities
 AROC,Utilities
-,Utilities
+Clearway Energy LLC,Utilities
 WSM,Retail
 AEO,Retail
 PAG,Retail
@@ -1806,13 +824,13 @@ JD,Retail
 CAVA,Retail
 DLTH,Retail
 CHWY,Retail
-,Finance and Real Estate
+FORD MOTOR CREDIT CO LLC,Finance and Real Estate
 STT,Finance and Real Estate
 STC,Finance and Real Estate
 BUSE,Finance and Real Estate
 RJF,Finance and Real Estate
 CBU,Finance and Real Estate
-,Finance and Real Estate
+WEBSTER FINANCIAL CORP,Finance and Real Estate
 HMN,Finance and Real Estate
 ADC,Finance and Real Estate
 THG,Finance and Real Estate
@@ -1880,145 +898,1127 @@ VMC,Mining
 CRC,Mining
 NESR,Mining
 HPK,Mining
-CBT,Manufacturing
-EMR,Electronics and Communications Equipment
-MTW,Manufacturing
-MSA,Instruments and Medical Devices
-PPG,Manufacturing
-KWR,Manufacturing
-LEVI,Manufacturing
-TSN,Manufacturing
-WST,Instruments and Medical Devices
-ITT,Manufacturing
-KLAC,Instruments and Medical Devices
-AAPL,Technology Hardware
-CNMD,Instruments and Medical Devices
-MHK,Manufacturing
-WNC,Manufacturing
-ATR,Manufacturing
-HAIN,Manufacturing
-SHOO,Manufacturing
-WAT,Instruments and Medical Devices
-ISRG,Instruments and Medical Devices
-CRI,Manufacturing
-AXON,Manufacturing
-ENTG,Manufacturing
-MDLZ,Manufacturing
-ZBH,Instruments and Medical Devices
-TDG,Manufacturing
-BGS,Manufacturing
-KDP,Manufacturing
-SEDG,Electronics and Communications Equipment
-TNDM,Instruments and Medical Devices
-SSYS,Technology Hardware
-FRPT,Manufacturing
-NVCR,Instruments and Medical Devices
-DD,Manufacturing
-GTES,Manufacturing
-NVT,Manufacturing
-GTX,Manufacturing
-ALAB,Electronics and Communications Equipment
-STE,Instruments and Medical Devices
-LI,Manufacturing
-OGN,Manufacturing
-TE,Electronics and Communications Equipment
-AMRZ,Manufacturing
-MATX,Transportation and Communications
-,Transportation and Communications
-RJET,Transportation and Communications
-JBLU,Transportation and Communications
-DAC,Transportation and Communications
-MPLX,Transportation and Communications
-UP,Transportation and Communications
-ETR,Utilities
-WM,Utilities
-,Utilities
-AWR,Utilities
-TXNM,Utilities
-NGL,Utilities
-CEG,Utilities
-WEN,Retail
-PZZA,Retail
-SGU,Retail
-AAP,Retail
-FIVE,Retail
-TXRH,Retail
-BLDR,Retail
-,Retail
-STKS,Retail
-ULTA,Retail
-QSR,Retail
-GO,Retail
-CPNG,Retail
-UNM,Finance and Real Estate
-FRT,Finance and Real Estate
-LNC,Finance and Real Estate
-APPS,Finance and Real Estate
-,Finance and Real Estate
-ELS,Finance and Real Estate
-ERIE,Finance and Real Estate
-,Finance and Real Estate
-KRC,Finance and Real Estate
-EQH,Finance and Real Estate
-FOR,Finance and Real Estate
-FAF,Finance and Real Estate
-MARA,Finance and Real Estate
-RLJ,Finance and Real Estate
-ESBA,Finance and Real Estate
-BHR,Finance and Real Estate
-HRTG,Finance and Real Estate
-SWDR,Finance and Real Estate
-SLQT,Finance and Real Estate
-OPAD,Finance and Real Estate
-DOUG,Finance and Real Estate
-CRBG,Finance and Real Estate
-,Software and IT Services
-ADBE,Software and IT Services
-GEN,Software and IT Services
-BSY,Software and IT Services
-FIVN,Software and IT Services
-NOW,Software and IT Services
-XYZ,Software and IT Services
-BAND,Software and IT Services
-FRSH,Software and IT Services
-RPD,Software and IT Services
-CXM,Software and IT Services
-TOST,Software and IT Services
-SOHU,Software and IT Services
-SKIL,Software and IT Services
-THC,Services
-R,Services
-RHI,Services
-UHS,Services
-CVSA,Services
-TTEK,Services
-FCN,Services
-KFRC,Services
-TNET,Services
-MMS,Services
-ICLR,Services
-MELI,Services
-,Services
-UTI,Services
-WU,Services
-G,Services
-TDOC,Services
-GH,Services
-NTRA,Services
-EVH,Services
-MSGK,Services
-WSC,Services
-DFIN,Services
-EQPT,Services
-CNXC,Services
-ATAT,Services
-DY,Construction
-AGX,Construction
-WCC,Wholesale
-UNFI,Wholesale
-SITE,Wholesale
-ASH,Wholesale
-EQT,Mining
-,Mining
-PTEN,Mining
-TALO,Mining
+SWKS,Electronics and Communications Equipment
+EPAC,Manufacturing
+CMI,Manufacturing
+FLS,Manufacturing
+HAS,Manufacturing
+HNI,Manufacturing
+MAS,Manufacturing
+MLKN,Manufacturing
+MYE,Manufacturing
+NUE,Manufacturing
+SGC,Manufacturing
+WDFC,Manufacturing
+MRK,Manufacturing
+KALU,Manufacturing
+MMSI,Instruments and Medical Devices
+TRMB,Instruments and Medical Devices
+MTX,Manufacturing
+JBL,Electronics and Communications Equipment
+OMCL,Technology Hardware
+SDSYA,Manufacturing
+WLK,Manufacturing
+"Hillenbrand, Inc.",Manufacturing
+JBTM,Manufacturing
+P,Technology Hardware
+WRBY,Instruments and Medical Devices
+UI,Electronics and Communications Equipment
+ZTS,Manufacturing
+MDT,Instruments and Medical Devices
+PENG,Electronics and Communications Equipment
+ENR,Electronics and Communications Equipment
+FTI,Manufacturing
+VREX,Electronics and Communications Equipment
+EYE,Instruments and Medical Devices
+CRSR,Technology Hardware
+BBIO,Manufacturing
+CARR,Manufacturing
+VNT,Instruments and Medical Devices
+RLX,Manufacturing
+CRLBF,Manufacturing
+FLNC,Electronics and Communications Equipment
+ODD,Manufacturing
+LOT,Manufacturing
+NATL,Technology Hardware
+NSRX,Manufacturing
+Q,Electronics and Communications Equipment
+GEL,Transportation and Communications
+CHTR,Transportation and Communications
+"ROKU, INC",Transportation and Communications
+VTOL,Transportation and Communications
+PANL,Transportation and Communications
+"Sun Country Airlines Holdings, LLC",Transportation and Communications
+DINO,Transportation and Communications
+LNG,Utilities
+PEG,Utilities
+IDA,Utilities
+Cleco Corporate Holdings LLC,Utilities
+KR,Retail
+MCD,Retail
+SHW,Retail
+HVT,Retail
+BBWI,Retail
+SIG,Retail
+URBN,Retail
+TSCO,Retail
+DLTR,Retail
+ZUMZ,Retail
+BJ,Retail
+SFM,Retail
+OLLI,Retail
+YUMC,Retail
+YI,Retail
+GRDN,Retail
+WRB,Finance and Real Estate
+CNA,Finance and Real Estate
+USB,Finance and Real Estate
+BRO,Finance and Real Estate
+TRV,Finance and Real Estate
+KEY,Finance and Real Estate
+JEF,Finance and Real Estate
+JOE,Finance and Real Estate
+FORTITUDE LIFE INSURANCE & ANNUITY CO,Finance and Real Estate
+CB,Finance and Real Estate
+HIW,Finance and Real Estate
+SVC,Finance and Real Estate
+ANG-PD,Finance and Real Estate
+ELV,Finance and Real Estate
+MPT,Finance and Real Estate
+EXR,Finance and Real Estate
+HCI,Finance and Real Estate
+APLE,Finance and Real Estate
+COLD,Finance and Real Estate
+NTB,Finance and Real Estate
+NMRK,Finance and Real Estate
+FUTU,Finance and Real Estate
+BKKT,Finance and Real Estate
+REAL BROKERAGE INC,Finance and Real Estate
+BOW,Finance and Real Estate
+FDS,Software and IT Services
+MANH,Software and IT Services
+LDOS,Software and IT Services
+DUOL,Software and IT Services
+SABR,Software and IT Services
+NAVN,Software and IT Services
+TEM,Software and IT Services
+BMBL,Software and IT Services
+ZETA,Software and IT Services
+ROL,Services
+EHC,Services
+CNTY,Services
+RBA,Services
+CRAI,Services
+NFLX,Services
+"Clear Channel Outdoor Holdings, Inc.",Services
+BR,Services
+AMC,Services
+FUBO,Services
+WH,Services
+AGL,Services
+GENI,Services
+PAY,Services
+"Mister Car Wash, Inc.",Services
+LTH,Services
+DOLE,Agriculture
+MHO,Construction
+DFH,Construction
+SLND,Construction
+AVT,Wholesale
+WSO,Wholesale
+BXC,Wholesale
+BCC,Wholesale
+FERG,Wholesale
+CMP,Mining
+LBRT,Mining
+CODQL,Mining
+MNR,Mining
+ABT,Manufacturing
+ADI,Electronics and Communications Equipment
+DAN,Manufacturing
+GD,Manufacturing
+GGG,Manufacturing
+IFF,Manufacturing
+PKOH,Manufacturing
+TFX,Instruments and Medical Devices
+TNC,Manufacturing
+TEX,Manufacturing
+UNION CARBIDE CORP /NEW/,Manufacturing
+RPM,Manufacturing
+DHR,Instruments and Medical Devices
+LRCX,Manufacturing
+CALY,Manufacturing
+SLGN,Manufacturing
+ALG,Manufacturing
+NBIX,Manufacturing
+CMCO,Manufacturing
+SEALED AIR CORP/DE,Manufacturing
+STLD,Manufacturing
+ANIP,Manufacturing
+UTHR,Manufacturing
+MDGL,Manufacturing
+JAZZ,Manufacturing
+SMCI,Technology Hardware
+NX,Manufacturing
+RARE,Manufacturing
+BE,Electronics and Communications Equipment
+MRNA,Manufacturing
+IR,Manufacturing
+CRCT,Manufacturing
+GEV,Electronics and Communications Equipment
+MDLN,Instruments and Medical Devices
+ARXS,Manufacturing
+GTN,Transportation and Communications
+VZ,Transportation and Communications
+FWRD,Transportation and Communications
+FDX,Transportation and Communications
+ZD,Transportation and Communications
+RLGT,Transportation and Communications
+ULH,Transportation and Communications
+"Global Business Travel Group, Inc.",Transportation and Communications
+SO,Utilities
+HE,Utilities
+NJR,Utilities
+PCG,Utilities
+CWT,Utilities
+TRGP,Utilities
+AM,Utilities
+KNTK,Utilities
+CATO,Retail
+TGT,Retail
+DG,Retail
+DRI,Retail
+VIPS,Retail
+BZUN,Retail
+PTRN,Retail
+DDL,Retail
+JPM,Finance and Real Estate
+UFCS,Finance and Real Estate
+GL,Finance and Real Estate
+AJG,Finance and Real Estate
+LINCOLN NATIONAL LIFE INSURANCE CO /IN/,Finance and Real Estate
+PACCAR FINANCIAL CORP,Finance and Real Estate
+MTG,Finance and Real Estate
+IRM,Finance and Real Estate
+ALLIANCEBERNSTEIN L.P.,Finance and Real Estate
+RIOT,Finance and Real Estate
+PRAA,Finance and Real Estate
+DLR,Finance and Real Estate
+HLNE,Finance and Real Estate
+ESNT,Finance and Real Estate
+ATH-PA,Finance and Real Estate
+INVH,Finance and Real Estate
+PLMR,Finance and Real Estate
+SOFI,Finance and Real Estate
+GCMG,Finance and Real Estate
+ALHC,Finance and Real Estate
+DAVE,Finance and Real Estate
+JCAP,Finance and Real Estate
+SNPS,Software and IT Services
+HUBS,Software and IT Services
+QTWO,Software and IT Services
+DDOG,Software and IT Services
+TTAN,Software and IT Services
+SNOW,Software and IT Services
+DT,Software and IT Services
+GDRX,Software and IT Services
+KD,Software and IT Services
+OMC,Services
+MNRO,Services
+STGW,Services
+MCRI,Services
+LAUR,Services
+DVA,Services
+MAR,Services
+GPN,Services
+EXLS,Services
+LYV,Services
+ETSY,Services
+IQV,Services
+NUTX,Services
+XMTR,Services
+CNDT,Services
+ADT,Services
+ARDT,Services
+LYFT,Services
+HIMS,Services
+FOUR,Services
+KLC,Services
+GETYQ,Services
+CON,Services
+PHM,Construction
+STRL,Construction
+GRBK,Construction
+BANL,Wholesale
+MUR,Mining
+WTI,Mining
+PR,Mining
+WTTR,Mining
+AMR,Mining
+CNR,Mining
+KLXE,Mining
+APOG,Manufacturing
+DCO,Manufacturing
+KODK,Instruments and Medical Devices
+ECL,Manufacturing
+GIS,Manufacturing
+IBM,Technology Hardware
+LZB,Manufacturing
+LEGGETT & PLATT INC,Manufacturing
+LLY,Manufacturing
+NPK,Manufacturing
+RGR,Manufacturing
+HOG,Manufacturing
+QCOM,Electronics and Communications Equipment
+LNN,Manufacturing
+FLEX,Electronics and Communications Equipment
+ESE,Electronics and Communications Equipment
+KAI,Manufacturing
+MYGN,Manufacturing
+AZTA,Manufacturing
+WAB,Manufacturing
+EPC,Manufacturing
+IPGP,Electronics and Communications Equipment
+ITGR,Instruments and Medical Devices
+ALNY,Manufacturing
+FTNT,Technology Hardware
+MPWR,Electronics and Communications Equipment
+AMPH,Manufacturing
+KOP,Manufacturing
+PANW,Technology Hardware
+GNRC,Electronics and Communications Equipment
+"Thermon Group Holdings, Inc.",Electronics and Communications Equipment
+TSEOQ,Manufacturing
+DELL,Technology Hardware
+ANET,Technology Hardware
+PMTS,Manufacturing
+"REV Group, Inc.",Manufacturing
+AVGO,Electronics and Communications Equipment
+ELAN,Manufacturing
+SYM,Manufacturing
+BLCO,Instruments and Medical Devices
+MMED,Instruments and Medical Devices
+UNP,Transportation and Communications
+NSC,Transportation and Communications
+SSP,Transportation and Communications
+LSTR,Transportation and Communications
+PAA,Transportation and Communications
+SAIA,Transportation and Communications
+NVGS,Transportation and Communications
+GXO,Transportation and Communications
+TAMPA ELECTRIC CO,Utilities
+WMB,Utilities
+WISCONSIN PUBLIC SERVICE CORP,Utilities
+DPL LLC,Utilities
+ED,Utilities
+EXC,Utilities
+AQN,Utilities
+VG,Utilities
+CRMT,Retail
+BKE,Retail
+PSMT,Retail
+ARCO,Retail
+SFIX,Retail
+BURL,Retail
+BOOT,Retail
+ACI,Retail
+VSXY,Retail
+AKA,Retail
+CINF,Finance and Real Estate
+DEERE JOHN CAPITAL CORP,Finance and Real Estate
+FHN,Finance and Real Estate
+NNN,Finance and Real Estate
+DGICB,Finance and Real Estate
+CDP,Finance and Real Estate
+KIM,Finance and Real Estate
+ALL,Finance and Real Estate
+ESS,Finance and Real Estate
+FRHC,Finance and Real Estate
+JLL,Finance and Real Estate
+AFG,Finance and Real Estate
+FBP,Finance and Real Estate
+CBRE,Finance and Real Estate
+KRG,Finance and Real Estate
+DRH,Finance and Real Estate
+OPRT,Finance and Real Estate
+RITM,Finance and Real Estate
+HG,Finance and Real Estate
+ARES INDUSTRIAL REAL ESTATE INCOME TRUST Inc.,Finance and Real Estate
+KNSL,Finance and Real Estate
+STEP,Finance and Real Estate
+TPL,Finance and Real Estate
+UIS,Software and IT Services
+LAWIL,Software and IT Services
+TYL,Software and IT Services
+INTU,Software and IT Services
+CVLT,Software and IT Services
+ASAN,Software and IT Services
+TRIP,Software and IT Services
+RDNW,Software and IT Services
+PCOR,Software and IT Services
+EVER,Software and IT Services
+TEAM,Software and IT Services
+HUYA,Software and IT Services
+MBLY,Software and IT Services
+SAIL,Software and IT Services
+KELYA,Services
+HCSG,Services
+RDNT,Services
+FISV,Services
+MAN,Services
+INCY,Services
+QNST,Services
+MLCO,Services
+V,Services
+LOPE,Services
+H,Services
+TAL,Services
+PXED,Services
+PYPL,Services
+ANGI,Services
+DRVN,Services
+ALIT,Services
+CTVA,Agriculture
+AVO,Agriculture
+VRNO,Agriculture
+LGIH,Construction
+REZI,Wholesale
+SM,Mining
+AR,Mining
+SDRL,Mining
+HESM,Mining
+ACDC,Mining
+BIO,Instruments and Medical Devices
+CRS,Manufacturing
+TAP,Manufacturing
+CTS,Electronics and Communications Equipment
+MOG-A,Manufacturing
+MSI,Electronics and Communications Equipment
+PCAR,Manufacturing
+PBI,Technology Hardware
+SON,Manufacturing
+VMI,Manufacturing
+COKE,Manufacturing
+COO,Instruments and Medical Devices
+MGA,Manufacturing
+ALTO,Manufacturing
+IEX,Manufacturing
+REGN,Manufacturing
+BIIB,Manufacturing
+VRTX,Manufacturing
+JBSS,Manufacturing
+GILD,Manufacturing
+FOSL,Instruments and Medical Devices
+EXEL,Manufacturing
+MKSI,Instruments and Medical Devices
+EXTR,Technology Hardware
+INSM,Manufacturing
+MTRN,Manufacturing
+NVMI,Instruments and Medical Devices
+GRMN,Instruments and Medical Devices
+AYI,Electronics and Communications Equipment
+SGI,Manufacturing
+SIMO,Electronics and Communications Equipment
+MWA,Manufacturing
+ADMA,Manufacturing
+FOXF,Manufacturing
+ZWS,Manufacturing
+"Apellis Pharmaceuticals, Inc.",Manufacturing
+GPRO,Instruments and Medical Devices
+SXC,Manufacturing
+ELF,Manufacturing
+WLKP,Manufacturing
+Atkore Inc.,Electronics and Communications Equipment
+AA,Manufacturing
+ACMR,Manufacturing
+JILL,Manufacturing
+NIO,Manufacturing
+TRLV,Manufacturing
+BRBR,Manufacturing
+ESAB,Manufacturing
+UAL,Transportation and Communications
+RCL,Transportation and Communications
+CHRW,Transportation and Communications
+CUMULUS MEDIA INC,Transportation and Communications
+NXST,Transportation and Communications
+EE,Utilities
+DDS,Retail
+DIN,Retail
+CVS,Retail
+PUBLIX SUPER MARKETS INC,Retail
+EAT,Retail
+EZPW,Retail
+QVCG,Retail
+FND,Retail
+RVLV,Retail
+HUM,Finance and Real Estate
+PRUCO LIFE INSURANCE CO,Finance and Real Estate
+AMP,Finance and Real Estate
+VNO,Finance and Real Estate
+REG,Finance and Real Estate
+SNEX,Finance and Real Estate
+SBAC,Finance and Real Estate
+RHP,Finance and Real Estate
+CNC,Finance and Real Estate
+ARES,Finance and Real Estate
+DLB,Finance and Real Estate
+DEI,Finance and Real Estate
+"SL GREEN OPERATING PARTNERSHIP, L.P.",Finance and Real Estate
+RM,Finance and Real Estate
+VAC,Finance and Real Estate
+NMIH,Finance and Real Estate
+SPNT,Finance and Real Estate
+BHF,Finance and Real Estate
+PWP,Finance and Real Estate
+CAN,Finance and Real Estate
+ROOT,Finance and Real Estate
+IREN,Finance and Real Estate
+BAM,Finance and Real Estate
+PSN,Software and IT Services
+MTCH,Software and IT Services
+PEGA,Software and IT Services
+NTCT,Software and IT Services
+BIDU,Software and IT Services
+VEEV,Software and IT Services
+ALRM,Software and IT Services
+DOCN,Software and IT Services
+UPWK,Software and IT Services
+IBEX,Software and IT Services
+CLVT,Software and IT Services
+PLTK,Software and IT Services
+BZ,Software and IT Services
+GHC,Services
+PAYX,Services
+MGM,Services
+USPH,Services
+CSGP,Services
+Aircastle LTD,Services
+WLDN,Services
+EDU,Services
+THRY,Services
+RRR,Services
+HTZ,Services
+HGV,Services
+OSW,Services
+LFST,Services
+TIC,Services
+FIX,Construction
+MCK,Wholesale
+CHEF,Wholesale
+USFD,Wholesale
+HOS,Mining
+DVN,Mining
+MTDR,Mining
+CRGY,Mining
+DEC,Mining
+WBI,Mining
+VNOM,Mining
+AVD,Manufacturing
+BDX,Instruments and Medical Devices
+CW,Manufacturing
+MAGN,Manufacturing
+GT,Manufacturing
+INTC,Electronics and Communications Equipment
+VYX,Technology Hardware
+PG,Manufacturing
+MLI,Manufacturing
+SFD,Manufacturing
+TKR,Manufacturing
+UFI,Manufacturing
+VFC,Manufacturing
+SXT,Manufacturing
+LCII,Manufacturing
+COHR,Instruments and Medical Devices
+IONS,Manufacturing
+ARWR,Manufacturing
+DECK,Manufacturing
+EXP,Manufacturing
+MTD,Instruments and Medical Devices
+LII,Manufacturing
+KTOS,Manufacturing
+TREX,Manufacturing
+NEU,Manufacturing
+AOSL,Electronics and Communications Equipment
+MTSI,Electronics and Communications Equipment
+FBIN,Manufacturing
+APTV,Manufacturing
+KN,Electronics and Communications Equipment
+DNOW,Manufacturing
+"AVANOS MEDICAL, INC.",Instruments and Medical Devices
+ICHR,Electronics and Communications Equipment
+ADNT,Manufacturing
+BKR,Manufacturing
+AMRX,Manufacturing
+TLRY,Manufacturing
+FIGS,Manufacturing
+CR,Manufacturing
+SARO,Manufacturing
+FLOC,Manufacturing
+XPO,Transportation and Communications
+IHRT,Transportation and Communications
+LBTYA,Transportation and Communications
+VSNT,Transportation and Communications
+LNT,Utilities
+"IPALCO ENTERPRISES, INC.",Utilities
+HTO,Utilities
+OGLETHORPE POWER CORP,Utilities
+CLH,Utilities
+PPL,Utilities
+"Boardwalk Pipeline Partners, LP",Utilities
+"Tri-State Generation & Transmission Association, Inc.",Utilities
+GAP,Retail
+LOW,Retail
+JACK,Retail
+CAKE,Retail
+PLCEQ,Retail
+SAH,Retail
+GCT,Retail
+BROS,Retail
+ALLY,Finance and Real Estate
+EGP,Finance and Real Estate
+SCHW,Finance and Real Estate
+VTR,Finance and Real Estate
+SPG,Finance and Real Estate
+PRU,Finance and Real Estate
+SAFT,Finance and Real Estate
+AHT,Finance and Real Estate
+AHL-PD,Finance and Real Estate
+EVR,Finance and Real Estate
+"Kennedy-Wilson Holdings, Inc.",Finance and Real Estate
+SBRA,Finance and Real Estate
+CNH Industrial Capital LLC,Finance and Real Estate
+BLK,Finance and Real Estate
+ADP,Software and IT Services
+PINS,Software and IT Services
+NBIS,Software and IT Services
+GWRE,Software and IT Services
+PCTY,Software and IT Services
+OKTA,Software and IT Services
+GLBE,Software and IT Services
+TBLA,Software and IT Services
+NCNO,Software and IT Services
+MTN,Services
+OPCH,Services
+MA,Services
+AMN,Services
+HURN,Services
+WMG,Services
+BABA,Services
+MSC,Services
+GOTU,Services
+STLN,Services
+LUCK,Services
+BTSG,Services
+DKNG,Services
+CAI,Services
+LION,Services
+FLR,Construction
+"QXO Insulation, LLC",Construction
+GPC,Wholesale
+COR,Wholesale
+CLF,Mining
+FCX,Mining
+KOS,Mining
+RNGR,Mining
+CLB,Mining
+ADM,Manufacturing
+CAT,Manufacturing
+CAG,Manufacturing
+DBD,Technology Hardware
+MEI,Electronics and Communications Equipment
+WWD,Electronics and Communications Equipment
+WOR,Manufacturing
+DE,Manufacturing
+TILE,Manufacturing
+CTAS,Manufacturing
+TTC,Manufacturing
+BRC,Manufacturing
+MNST,Manufacturing
+THRM,Manufacturing
+DAR,Manufacturing
+HELE,Electronics and Communications Equipment
+RMD,Instruments and Medical Devices
+ATI,Manufacturing
+LOGI,Technology Hardware
+AME,Instruments and Medical Devices
+INVX,Manufacturing
+ON,Electronics and Communications Equipment
+JHX,Manufacturing
+CMPR,Manufacturing
+COLL,Manufacturing
+PLOW,Manufacturing
+CVGI,Manufacturing
+TSLA,Manufacturing
+MERCQ,Manufacturing
+PCRX,Manufacturing
+UAN,Manufacturing
+QUAD,Manufacturing
+LYB,Manufacturing
+SUN,Manufacturing
+CSTM,Manufacturing
+MTUS,Manufacturing
+SUPN,Manufacturing
+JELD,Manufacturing
+KTB,Manufacturing
+REYN,Manufacturing
+RKLB,Manufacturing
+EMBC,Instruments and Medical Devices
+"BURLINGTON NORTHERN SANTA FE, LLC",Transportation and Communications
+EXPE,Transportation and Communications
+SBLK,Transportation and Communications
+AMCX,Transportation and Communications
+NFG,Utilities
+ES,Utilities
+AVA,Utilities
+WEC,Utilities
+OKE,Utilities
+CNP,Utilities
+"Cheniere Corpus Christi Holdings, LLC",Utilities
+VLGEA,Retail
+SPH,Retail
+FLWS,Retail
+CTRN,Retail
+DBI,Retail
+PRTS,Retail
+NGVC,Retail
+WOOF,Retail
+SVV,Retail
+AFL,Finance and Real Estate
+AIG,Finance and Real Estate
+CUZ,Finance and Real Estate
+MRSH,Finance and Real Estate
+ORI,Finance and Real Estate
+DOC,Finance and Real Estate
+FCNCA,Finance and Real Estate
+RGA,Finance and Real Estate
+CASH,Finance and Real Estate
+SUI,Finance and Real Estate
+CIGI,Finance and Real Estate
+MET,Finance and Real Estate
+EQIX,Finance and Real Estate
+CME,Finance and Real Estate
+HR,Finance and Real Estate
+EIG,Finance and Real Estate
+RILY,Finance and Real Estate
+PRI,Finance and Real Estate
+AGNT,Finance and Real Estate
+OSCR,Finance and Real Estate
+PLGO,Finance and Real Estate
+EPRT,Finance and Real Estate
+CHYM,Finance and Real Estate
+JXN,Finance and Real Estate
+BNT,Finance and Real Estate
+FG,Finance and Real Estate
+ARX,Finance and Real Estate
+FIGR,Finance and Real Estate
+TTWO,Software and IT Services
+CSG SYSTEMS INTERNATIONAL INC,Software and IT Services
+PLTR,Software and IT Services
+APPF,Software and IT Services
+APPN,Software and IT Services
+INTA,Software and IT Services
+PAYC,Software and IT Services
+NTNX,Software and IT Services
+TENB,Software and IT Services
+TTD,Software and IT Services
+BRZE,Software and IT Services
+CARS,Software and IT Services
+DXC,Software and IT Services
+PATH,Software and IT Services
+CCC,Software and IT Services
+NTSK,Software and IT Services
+VSEC,Services
+TTEC,Services
+CHH,Services
+CPAY,Services
+LINC,Services
+HRI,Services
+HQY,Services
+PRKS,Services
+HLT,Services
+ADV,Services
+PSFE,Services
+MBGL,Services
+GTBIF,Agriculture
+MTZ,Construction
+IESC,Construction
+HWKN,Wholesale
+RS,Wholesale
+SCSC,Wholesale
+DXPE,Wholesale
+QXO,Wholesale
+CNM,Wholesale
+EXE,Mining
+CNX,Mining
+FANG,Mining
+CECO,Manufacturing
+HWM,Manufacturing
+ATRO,Manufacturing
+BCPC,Manufacturing
+BAX,Instruments and Medical Devices
+BMY,Manufacturing
+RVTY,Instruments and Medical Devices
+GE,Electronics and Communications Equipment
+HSY,Manufacturing
+MOD,Manufacturing
+POWL,Electronics and Communications Equipment
+AOS,Electronics and Communications Equipment
+SPB,Electronics and Communications Equipment
+NKE,Manufacturing
+ONTO,Instruments and Medical Devices
+OI,Manufacturing
+TRS,Manufacturing
+CHART INDUSTRIES INC,Manufacturing
+BDC,Manufacturing
+GBX,Manufacturing
+ADTN,Electronics and Communications Equipment
+EAF,Electronics and Communications Equipment
+CIEN,Electronics and Communications Equipment
+AMKR,Electronics and Communications Equipment
+COLM,Manufacturing
+ILMN,Instruments and Medical Devices
+ENOV,Instruments and Medical Devices
+ENPH,Electronics and Communications Equipment
+GM,Manufacturing
+VISN,Electronics and Communications Equipment
+ETN,Manufacturing
+AXSM,Manufacturing
+BW,Manufacturing
+GOLF,Manufacturing
+AVTR,Instruments and Medical Devices
+MRVL,Electronics and Communications Equipment
+COOK,Electronics and Communications Equipment
+CDRE,Instruments and Medical Devices
+GEHC,Instruments and Medical Devices
+VLTO,Instruments and Medical Devices
+WS,Manufacturing
+RAL,Instruments and Medical Devices
+CTGG,Transportation and Communications
+LUV,Transportation and Communications
+ATNI,Transportation and Communications
+SEAL-PA,Transportation and Communications
+NMM,Transportation and Communications
+INSW,Transportation and Communications
+SOBO,Transportation and Communications
+GLIBA,Transportation and Communications
+TUCSON ELECTRIC POWER CO,Utilities
+CMS,Utilities
+WES,Utilities
+KMX,Retail
+PLAY,Retail
+REAL,Retail
+SHAK,Retail
+BNED,Retail
+LESLQ,Retail
+BEN,Finance and Real Estate
+HSBC USA INC /MD/,Finance and Real Estate
+AON,Finance and Real Estate
+O,Finance and Real Estate
+PRK,Finance and Real Estate
+CACC,Finance and Real Estate
+CBL,Finance and Real Estate
+EVEREST REINSURANCE HOLDINGS INC,Finance and Real Estate
+SSRM,Finance and Real Estate
+TIAA REAL ESTATE ACCOUNT,Finance and Real Estate
+AMG,Finance and Real Estate
+MORN,Finance and Real Estate
+GLRE,Finance and Real Estate
+ATLC,Finance and Real Estate
+STWD,Finance and Real Estate
+JRVR,Finance and Real Estate
+AHR,Finance and Real Estate
+BSTT,Finance and Real Estate
+VICI,Finance and Real Estate
+TIGR,Finance and Real Estate
+IGIC,Finance and Real Estate
+NICE,Software and IT Services
+EGHT,Software and IT Services
+CRM,Software and IT Services
+DBX,Software and IT Services
+BILI,Software and IT Services
+APP,Software and IT Services
+FROG,Software and IT Services
+RXT,Software and IT Services
+U,Software and IT Services
+KVYO,Software and IT Services
+"Inotiv, Inc.",Services
+BYD,Services
+LH,Services
+ENSG,Services
+CROSS COUNTRY HEALTHCARE INC,Services
+SELECT MEDICAL HOLDINGS CORP,Services
+YELP,Services
+ACN,Services
+CVEO,Services
+ONT,Services
+BALY,Services
+CTEV,Services
+"Enhabit, Inc.",Services
+BATRA,Services
+AMTM,Services
+MYRG,Construction
+PWR,Construction
+Great Lakes Dredge & Dock CORP,Construction
+CCS,Construction
+GWW,Wholesale
+ANDE,Wholesale
+WLFC,Wholesale
+LKQ,Wholesale
+Coterra Energy Inc.,Mining
+NE,Mining
+BA,Manufacturing
+BF-B,Manufacturing
+HUBB,Electronics and Communications Equipment
+LECO,Manufacturing
+LPX,Manufacturing
+MOV,Instruments and Medical Devices
+OLN,Manufacturing
+OXM,Manufacturing
+SMP,Manufacturing
+SunOpta Inc.,Manufacturing
+PLXS,Electronics and Communications Equipment
+PPC,Manufacturing
+SYNA,Electronics and Communications Equipment
+JCI,Manufacturing
+ZBRA,Manufacturing
+UFPT,Instruments and Medical Devices
+MPAA,Manufacturing
+SAM,Manufacturing
+SRI,Manufacturing
+BMRN,Manufacturing
+IMMR,Technology Hardware
+TDY,Instruments and Medical Devices
+VC,Manufacturing
+GKOS,Instruments and Medical Devices
+CCK,Manufacturing
+GMED,Instruments and Medical Devices
+KRO,Manufacturing
+FSLR,Electronics and Communications Equipment
+CROX,Manufacturing
+OC,Manufacturing
+CVI,Manufacturing
+PSX,Manufacturing
+PRGO,Manufacturing
+INSP,Instruments and Medical Devices
+CC,Manufacturing
+LITE,Electronics and Communications Equipment
+HCM,Manufacturing
+KNSA,Manufacturing
+HRMY,Manufacturing
+DRS,Instruments and Medical Devices
+PHIN,Manufacturing
+ARM,Electronics and Communications Equipment
+CLMT,Manufacturing
+PRMB,Manufacturing
+IDT,Transportation and Communications
+TEN,Transportation and Communications
+SFL,Transportation and Communications
+ALGT,Transportation and Communications
+CALX,Transportation and Communications
+TNK,Transportation and Communications
+Hughes Satellite Systems Corp,Transportation and Communications
+VRRM,Transportation and Communications
+OPTU,Transportation and Communications
+DAYTON POWER & LIGHT CO,Utilities
+ATO,Utilities
+PNW,Utilities
+NRG,Utilities
+OGE,Utilities
+CQP,Utilities
+"Sabine Pass Liquefaction, LLC",Utilities
+XIFR,Utilities
+NFE,Utilities
+CTRI,Utilities
+HD,Retail
+KSS,Retail
+COST,Retail
+BJRI,Retail
+LAD,Retail
+CMG,Retail
+CBRL,Retail
+NXH,Retail
+ABG,Retail
+FWRG,Retail
+AXP,Finance and Real Estate
+CRD-A,Finance and Real Estate
+PGR,Finance and Real Estate
+WY,Finance and Real Estate
+OHI,Finance and Real Estate
+FR,Finance and Real Estate
+SLG,Finance and Real Estate
+PDM,Finance and Real Estate
+PLD,Finance and Real Estate
+PROASSURANCE CORP,Finance and Real Estate
+IBKR,Finance and Real Estate
+PSA,Finance and Real Estate
+LPLA,Finance and Real Estate
+MMI,Finance and Real Estate
+HOOD,Finance and Real Estate
+OPEN,Finance and Real Estate
+HGTY,Finance and Real Estate
+PGY,Finance and Real Estate
+JAN,Finance and Real Estate
+JKHY,Software and IT Services
+APLD,Software and IT Services
+EPAM,Software and IT Services
+RNG,Software and IT Services
+TEAD,Software and IT Services
+CARG,Software and IT Services
+ATHM,Software and IT Services
+SNAP,Software and IT Services
+WIX,Software and IT Services
+S,Software and IT Services
+GDDY,Software and IT Services
+GTLB,Software and IT Services
+VERX,Software and IT Services
+EVCM,Software and IT Services
+WAY,Software and IT Services
+NIQ,Software and IT Services
+EFX,Services
+CAR,Services
+FICO,Services
+"CBIZ, Inc.",Services
+URI,Services
+CRTO,Services
+FTAI,Services
+CZR,Services
+ZG,Services
+SE,Services
+IQ,Services
+CALAVO GROWERS INC,Agriculture
+NVR,Construction
+KBR,Construction
+RUN,Construction
+ROAD,Construction
+UVV,Wholesale
+VSTS,Wholesale
+VAL,Mining
+ARLP,Mining
+PUMP,Mining
+BORR,Mining
+BKV,Mining
+AESI,Mining
+DLX,Manufacturing
+BOOM,Manufacturing
+F,Manufacturing
+GFF,Manufacturing
+MZTI,Manufacturing
+PATK,Manufacturing
+PVH,Manufacturing
+SMTC,Electronics and Communications Equipment
+SKY,Manufacturing
+VSH,Electronics and Communications Equipment
+WHR,Electronics and Communications Equipment
+HXL,Manufacturing
+CSL,Manufacturing
+APH,Electronics and Communications Equipment
+MCHP,Electronics and Communications Equipment
+ICUI,Instruments and Medical Devices
+BHC,Manufacturing
+TWI,Manufacturing
+SSD,Manufacturing
+PII,Manufacturing
+STRT,Manufacturing
+TGTX,Manufacturing
+NTAP,Technology Hardware
+VATE,Manufacturing
+RL,Manufacturing
+CORT,Manufacturing
+HUN,Manufacturing
+RBC,Manufacturing
+"SUPERNUS PHARMACEUTICALS, INC.",Manufacturing
+Domtar CORP,Manufacturing
+BVS,Instruments and Medical Devices
+LW,Manufacturing
+TXG,Instruments and Medical Devices
+LCID,Manufacturing
+YSG,Manufacturing
+SWIM,Manufacturing
+MH,Manufacturing
+SN,Electronics and Communications Equipment
+BG,Manufacturing
+FPS,Electronics and Communications Equipment
+GATX,Transportation and Communications
+CSX,Transportation and Communications
+"Level 3 Parent, LLC",Transportation and Communications
+HTLD,Transportation and Communications
+TK,Transportation and Communications
+UPS,Transportation and Communications
+CPK,Utilities
+POR,Utilities
+SRE,Utilities
+EPD,Utilities
+OTTR,Utilities
+CWEN,Utilities
+VST,Utilities
+DTM,Utilities
+NWE,Utilities
+SMC,Utilities
+WMT,Retail
+WMK,Retail
+AN,Retail
+SBUX,Retail
+RUSHA,Retail
+GPI,Retail
+LKNCY,Retail
+C,Finance and Real Estate
+KMPR,Finance and Real Estate
+ONIT,Finance and Real Estate
+HIG,Finance and Real Estate
+CRVL,Finance and Real Estate
+MAA,Finance and Real Estate
+WPC,Finance and Real Estate
+BXP,Finance and Real Estate
+EPR,Finance and Real Estate
+DHC,Finance and Real Estate
+NDAQ,Finance and Real Estate
+MOH,Finance and Real Estate
+CNO,Finance and Real Estate
+MKTX,Finance and Real Estate
+LAZ,Finance and Real Estate
+BNY,Finance and Real Estate
+REXR,Finance and Real Estate
+CANG,Finance and Real Estate
+LINE,Finance and Real Estate
+TPG,Finance and Real Estate
+Bitcoin Depot Inc.,Finance and Real Estate
+MRP,Finance and Real Estate
+NTES,Software and IT Services
+DOCU,Software and IT Services
+WDAY,Software and IT Services
+SSNC,Software and IT Services
+MQ,Software and IT Services
+SSTK,Software and IT Services
+FIG,Software and IT Services
+ZM,Software and IT Services
+SHOP,Software and IT Services
+MGNI,Software and IT Services
+MOMO,Software and IT Services
+COUR,Software and IT Services
+GOOGL,Software and IT Services
+SPGI,Services
+EBAY,Services
+SUMISHO AIR LEASE CORP,Services
+ACHC,Services
+PK,Services
+PLNT,Services
+AHCO,Services
+PRG,Services
+FUN,Services
+KBH,Construction
+MTRX,Construction
+DHI,Construction
+IBP,Construction
+ARW,Wholesale
+CENT,Wholesale
+HSIC,Wholesale
+MSM,Wholesale
+INGM,Wholesale
+NPT,Wholesale
+OII,Mining
+CDE,Mining
+RRC,Mining
+SCCO,Mining
+NOG,Mining
+NBR,Mining
+CHRD,Mining
