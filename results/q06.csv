@@ -1,0 +1,43 @@
+sector,ticker,operating_margin_pct,rank_in_sector
+Agriculture,CALM,12.0,1
+Agriculture,GTBIF,11.7,2
+Agriculture,AVO,4.7,3
+Construction,STRL,16.3,1
+Construction,,14.6,2
+Construction,,14.4,3
+Electronics and Communications Equipment,NVDA,60.4,1
+Electronics and Communications Equipment,AVGO,39.9,2
+Electronics and Communications Equipment,OLED,38.2,3
+Finance and Real Estate,,102.3,1
+Finance and Real Estate,MRP,80.9,2
+Finance and Real Estate,,77.0,3
+Instruments and Medical Devices,RMD,32.7,1
+Instruments and Medical Devices,ISRG,29.3,2
+Instruments and Medical Devices,NVMI,28.8,3
+Manufacturing,FLS,inf,1
+Manufacturing,RPRX,65.6,2
+Manufacturing,PTCT,50.1,3
+Mining,HESM,62.2,1
+Mining,SCCO,52.2,2
+Mining,GPOR,42.2,3
+Retail,MCD,46.1,1
+Retail,YUM,31.3,2
+Retail,WING,25.7,3
+Services,V,60.0,1
+Services,MA,57.6,2
+Services,MSCI,54.7,3
+Software and IT Services,ATHM,236.3,1
+Software and IT Services,APP,75.8,2
+Software and IT Services,VRSN,67.7,3
+Technology Hardware,ANET,42.8,1
+Technology Hardware,AAPL,32.0,2
+Technology Hardware,FTNT,30.7,3
+Transportation and Communications,,7671.4,1
+Transportation and Communications,VRRM,179.3,2
+Transportation and Communications,GSL,56.8,3
+Utilities,WTRG,75.9,1
+Utilities,,66.2,2
+Utilities,,55.3,3
+Wholesale,AENT,1116.1,1
+Wholesale,DPZ,19.3,2
+Wholesale,TEL,18.6,3

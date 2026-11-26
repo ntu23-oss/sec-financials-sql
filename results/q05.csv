@@ -1,0 +1,14 @@
+sector,n_companies,median_gross_margin_pct,median_operating_margin_pct
+Instruments and Medical Devices,71,55.7,13.2
+Finance and Real Estate,22,39.1,8.7
+Manufacturing,305,33.4,8.4
+Construction,24,15.8,7.4
+Mining,9,15.3,7.4
+Electronics and Communications Equipment,92,38.6,7.1
+Technology Hardware,18,45.1,6.8
+Services,69,35.0,6.6
+Retail,78,34.0,4.4
+Wholesale,49,23.0,3.5
+Software and IT Services,114,74.1,3.4
+Agriculture,7,11.6,3.2
+Transportation and Communications,7,36.2,2.9
