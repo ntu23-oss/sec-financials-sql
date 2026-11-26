@@ -18,8 +18,8 @@ XBRL financials look clean and aren't. The same line item comes under different 
 Full specs in [PROBLEMS.md](PROBLEMS.md), queries in [solutions/](solutions/), output in [results/SUMMARY.md](results/SUMMARY.md).
 
 ## Findings
+Across 2,023 U.S. filers with at least $500M in revenue, the tie-out check proved to be most useful. Reported gross profit failed to reconcile with revenue minus cost of revenue for a few dozen company-years, Autohome was off by more than 5,000%, consistent with mixed RMB and USD tags, and eHealth was off about 60%, from a nonstandard cost tag. Tag inconsistency also drives false signals elsewhere: BlackRock's apparent 89% revenue growth in 2025 comes from a change in which revenue tag it reported, not from the business. Return on equity above 1,000% at Colgate-Palmolive and Boeing is real arithmetic on equity shrunk by years of buybacks and losses, a reminder that ROE needs a balance-sheet check. Among companies sharing its SIC code, namely Qualcomm, Ubiquiti, and Vislink, Motorola Solutions sits in the middle on operating margin at 25.6%, with 8% revenue growth.
 
-*Write three to five sentences here once the results are in: the most surprising number, one data-quality issue you found, and what the MSI peer benchmark shows.*
 
 ## How it works
 
