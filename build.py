@@ -21,6 +21,7 @@ import json
 import pathlib
 
 import duckdb
+import pandas as pd
 
 from concepts import DURATION, INSTANT, REVENUE_PRECEDENCE, YEARS, frame_name
 
@@ -39,13 +40,14 @@ def build(raw: pathlib.Path, db: pathlib.Path):
         tick.setdefault(rec["cik"], rec)  # first listed ticker per company
 
     subs = [json.loads(p.read_text()) for p in sorted((raw / "submissions").glob("*.json"))]
-    con.execute("""CREATE TABLE companies(cik INTEGER PRIMARY KEY, ticker VARCHAR, name VARCHAR,
-                   exchange VARCHAR, sic INTEGER, sic_description VARCHAR, fiscal_year_end VARCHAR)""")
-    con.executemany("INSERT INTO companies VALUES (?,?,?,?,?,?,?)", [
+    companies = pd.DataFrame([
         (int(s["cik"]), tick.get(int(s["cik"]), {}).get("ticker"), s["name"],
          tick.get(int(s["cik"]), {}).get("exchange"),
          int(s["sic"]) if s.get("sic") else None, s.get("sicDescription"), s.get("fiscalYearEnd"))
-        for s in subs])
+        for s in subs], columns=["cik", "ticker", "name", "exchange", "sic", "sic_description", "fiscal_year_end"])
+    con.execute("""CREATE TABLE companies AS SELECT cik::INTEGER AS cik, ticker::VARCHAR AS ticker, name::VARCHAR AS name,
+                   exchange::VARCHAR AS exchange, sic::INTEGER AS sic, sic_description::VARCHAR AS sic_description,
+                   fiscal_year_end::VARCHAR AS fiscal_year_end FROM companies""")
 
     rows = []
     for concept in DURATION + INSTANT:
@@ -56,9 +58,10 @@ def build(raw: pathlib.Path, db: pathlib.Path):
             for d in json.loads(p.read_text())["data"]:
                 rows.append((d["cik"], concept, y, frame_name(concept, y), float(d["val"]),
                              d.get("start"), d["end"], d.get("accn")))
-    con.execute("""CREATE TABLE facts(cik INTEGER, concept VARCHAR, fy INTEGER, period VARCHAR,
-                   value DOUBLE, start_date DATE, end_date DATE, accn VARCHAR)""")
-    con.executemany("INSERT INTO facts VALUES (?,?,?,?,?,?,?,?)", rows)
+    facts = pd.DataFrame(rows, columns=["cik", "concept", "fy", "period", "value", "start_date", "end_date", "accn"])
+    con.execute("""CREATE TABLE facts AS SELECT cik::INTEGER AS cik, concept::VARCHAR AS concept, fy::INTEGER AS fy,
+                   period::VARCHAR AS period, value::DOUBLE AS value, start_date::DATE AS start_date,
+                   end_date::DATE AS end_date, accn::VARCHAR AS accn FROM facts""")
     con.execute("DELETE FROM facts WHERE cik NOT IN (SELECT cik FROM companies)")
 
     con.execute(f"CREATE TABLE sectors AS SELECT * FROM read_csv_auto('{HERE / 'sectors.csv'}')")
