@@ -5,7 +5,8 @@
 
 Tables
   companies(cik, ticker, name, exchange, sic, sic_description, fiscal_year_end)
-      Only companies with an SIC lookup (the fetch universe).
+      Only companies with an SIC lookup (the fetch universe). A company with no listed
+      ticker gets its name in the ticker column, so every row has a label.
   facts(cik, concept, fy, period, value, start_date, end_date, accn)
       Long format: one row per company, concept and year. Values in USD.
       fy is the calendar year of SEC's frame (CY2024 -> 2024).
@@ -41,7 +42,7 @@ def build(raw: pathlib.Path, db: pathlib.Path):
 
     subs = [json.loads(p.read_text()) for p in sorted((raw / "submissions").glob("*.json"))]
     companies = pd.DataFrame([
-        (int(s["cik"]), tick.get(int(s["cik"]), {}).get("ticker"), s["name"],
+        (int(s["cik"]), (tick.get(int(s["cik"]), {}).get("ticker") or (s.get("tickers") or [None])[0] or s["name"]), s["name"],
          tick.get(int(s["cik"]), {}).get("exchange"),
          int(s["sic"]) if s.get("sic") else None, s.get("sicDescription"), s.get("fiscalYearEnd"))
         for s in subs], columns=["cik", "ticker", "name", "exchange", "sic", "sic_description", "fiscal_year_end"])

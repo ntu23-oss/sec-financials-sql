@@ -22,11 +22,20 @@ def title(q):
     return m.group(1).rstrip(".") if m else f"Problem {q}"
 
 
+def _fmt(v):
+    """Money and ratios get thousands separators; IDs, years and counts stay plain."""
+    if v is None or (isinstance(v, float) and v != v):
+        return ""
+    if isinstance(v, float):
+        return f"{v:,.2f}".rstrip("0").rstrip(".") if abs(v) >= 1000 else f"{v:g}"
+    return str(v)
+
+
 def md_table(df, n=15):
     head = df.head(n)
     lines = ["| " + " | ".join(head.columns) + " |", "|" + "---|" * len(head.columns)]
     for row in head.itertuples(index=False):
-        lines.append("| " + " | ".join("" if v is None else f"{v:,}" if isinstance(v, (int, float)) and not isinstance(v, bool) else str(v) for v in row) + " |")
+        lines.append("| " + " | ".join(_fmt(v) for v in row) + " |")
     if len(df) > n:
         lines.append(f"\n*{len(df) - n} more rows in the CSV.*")
     return "\n".join(lines)

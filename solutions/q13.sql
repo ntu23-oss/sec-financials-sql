@@ -7,6 +7,6 @@ WITH g AS (
   FROM revenue_clean WHERE fy BETWEEN 2019 AND 2025)
 SELECT c.ticker, ROUND(MAX(revenue) FILTER (WHERE fy=2019)/1e6,1) AS rev_2019_musd, ROUND(MAX(revenue) FILTER (WHERE fy=2025)/1e6,1) AS rev_2025_musd
 FROM g JOIN companies c USING (cik)
-GROUP BY c.ticker
+GROUP BY c.cik, c.ticker
 HAVING COUNT(*)=7 AND COUNT(*) FILTER (WHERE fy>2019 AND up AND gap=1)=6
 ORDER BY c.ticker

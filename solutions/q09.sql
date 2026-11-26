@@ -8,5 +8,5 @@ WITH y AS (
   FROM facts WHERE fy BETWEEN 2021 AND 2025 GROUP BY cik, fy)
 SELECT c.ticker, COUNT(*) FILTER (WHERE fcf < 0) AS negative_years, ROUND(SUM(fcf)/1e6,1) AS total_fcf_musd
 FROM y JOIN companies c USING (cik)
-GROUP BY c.ticker HAVING COUNT(*) FILTER (WHERE fcf < 0) >= 2
+GROUP BY c.cik, c.ticker HAVING COUNT(*) FILTER (WHERE fcf < 0) >= 2
 ORDER BY negative_years DESC, c.ticker

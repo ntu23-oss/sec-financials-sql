@@ -81,7 +81,7 @@ def main():
             continue
         s = get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", ua)
         if s:
-            save(out, {k: s.get(k) for k in ("cik", "name", "sic", "sicDescription", "fiscalYearEnd")})
+            save(out, {k: s.get(k) for k in ("cik", "name", "tickers", "sic", "sicDescription", "fiscalYearEnd")})
         if i % 100 == 0:
             print(f"  {i}/{len(ciks)}")
     print("done: now run python3 build.py")
